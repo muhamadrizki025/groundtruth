@@ -1,0 +1,164 @@
+{
+ "_recorded": true,
+ "_recorded_at": "2026-12-02T05:01:31.672Z",
+ "request": {
+  "method": "getTokenLargestAccounts",
+  "params": [
+   "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+   {
+    "commitment": "confirmed"
+   }
+  ]
+ },
+ "response": {
+  "jsonrpc": "2.0",
+  "result": {
+   "context": {
+    "apiVersion": "4.3.0",
+    "slot": 476443425
+   },
+   "value": [
+    {
+     "address": "FwF5ddHTvMKBiWHVNjPjwGaxU55c96HeQ7TuQ9BnThXV",
+     "amount": "44427288550523077",
+     "decimals": 9,
+     "uiAmount": 44427288.55052308,
+     "uiAmountString": "44427288.550523077"
+    },
+    {
+     "address": "2bMaGxkXCzYBeWCg4m4grTGNRYeCiDmCVQnTQFrJ8uN2",
+     "amount": "30109370038323177",
+     "decimals": 9,
+     "uiAmount": 30109370.038323175,
+     "uiAmountString": "30109370.038323177"
+    },
+    {
+     "address": "5JZCv8LLDnoFVJxhcqSVoBmdy9cn3kLNVLnwHAyRch3p",
+     "amount": "20705313071445988",
+     "decimals": 9,
+     "uiAmount": 20705313.071445987,
+     "uiAmountString": "20705313.071445988"
+    },
+    {
+     "address": "3tXv7zJydwjR92mPBwCBXtdazUK8HHDc9CFFg5RgWLqd",
+     "amount": "14500910771765073",
+     "decimals": 9,
+     "uiAmount": 14500910.771765072,
+     "uiAmountString": "14500910.771765073"
+    },
+    {
+     "address": "F5JDuoBudSS7JCkrC56CEuGq31EGeTPCRMik5gkVqqbp",
+     "amount": "10212687841287925",
+     "decimals": 9,
+     "uiAmount": 10212687.841287924,
+     "uiAmountString": "10212687.841287925"
+    },
+    {
+     "address": "8EiQw5zBbk2ZE7QB6poRU274sErgrxvYhui7qsrRGYsT",
+     "amount": "10132723700396815",
+     "decimals": 9,
+     "uiAmount": 10132723.700396815,
+     "uiAmountString": "10132723.700396815"
+    },
+    {
+     "address": "BFfmoEpEjGpZ9fwTyFYFDv9we5EX6rb4k6vjHXMwWBpN",
+     "amount": "9319014898978928",
+     "decimals": 9,
+     "uiAmount": 9319014.898978928,
+     "uiAmountString": "9319014.898978928"
+    },
+    {
+     "address": "4o3qwrPZ6H3ZNHps9Le84h9QNoanXhjYkMzs6xBZF5gw",
+     "amount": "9220552539517451",
+     "decimals": 9,
+     "uiAmount": 9220552.539517451,
+     "uiAmountString": "9220552.539517451"
+    },
+    {
+     "address": "EERy3mN8BosukCZPQvMNfLvfh7VRtm62Xje7QNWccYJn",
+     "amount": "9093917701787793",
+     "decimals": 9,
+     "uiAmount": 9093917.701787792,
+     "uiAmountString": "9093917.701787793"
+    },
+    {
+     "address": "FJh6qqpXrDTotR1wo4h33wu1nyJCHRQu7ZvaewbrKoiS",
+     "amount": "8832295403318722",
+     "decimals": 9,
+     "uiAmount": 8832295.403318722,
+     "uiAmountString": "8832295.403318722"
+    },
+    {
+     "address": "64o3S5MH7iTZLYG5x79Q2aFNhbn4TERCoiVHXCAVNhhn",
+     "amount": "8547090415807839",
+     "decimals": 9,
+     "uiAmount": 8547090.41580784,
+     "uiAmountString": "8547090.415807839"
+    },
+    {
+     "address": "9MPTvxqKr5UbQoqSvssSVmSPEQz9VAgvny31MYSkvp37",
+     "amount": "8479254447475356",
+     "decimals": 9,
+     "uiAmount": 8479254.447475355,
+     "uiAmountString": "8479254.447475356"
+    },
+    {
+     "address": "BD6qEpg2Fk12PDkpvYEyPN8Qr1ynWYWbtdQBNiq43AP8",
+     "amount": "7915490671557156",
+     "decimals": 9,
+     "uiAmount": 7915490.671557156,
+     "uiAmountString": "7915490.671557156"
+    },
+    {
+     "address": "AVvR4oWs5eDiM6hYd4jFfcwUjchX6SyyGmtBa25Pa1fN",
+     "amount": "7789947522470426",
+     "decimals": 9,
+     "uiAmount": 7789947.522470426,
+     "uiAmountString": "7789947.522470426"
+    },
+    {
+     "address": "CU27iPVuMKfSLTxDFU3iWxh41vMoniZDysc8RcosDyvT",
+     "amount": "7458462341962416",
+     "decimals": 9,
+     "uiAmount": 7458462.341962416,
+     "uiAmountString": "7458462.341962416"
+    },
+    {
+     "address": "7pCXfcEu5e39QrRfM8csFebpHbeuwAj4gbZQFKrgjbKh",
+     "amount": "7328531731702769",
+     "decimals": 9,
+     "uiAmount": 7328531.731702769,
+     "uiAmountString": "7328531.731702769"
+    },
+    {
+     "address": "GDJT2kRDywJNzuGR1HdaP8K5FU1oLAyRLLjdXeMoWP6A",
+     "amount": "7025412314386123",
+     "decimals": 9,
+     "uiAmount": 7025412.314386123,
+     "uiAmountString": "7025412.314386123"
+    },
+    {
+     "address": "5vwhpgNNXeED6irNrwdujoCR6B34Lc24nk7HNiVZdPDD",
+     "amount": "5850398299044693",
+     "decimals": 9,
+     "uiAmount": 5850398.299044693,
+     "uiAmountString": "5850398.299044693"
+    },
+    {
+     "address": "FRob44KeB418LorQ28dBM4ZmJ9opQjvzLfTbVsfiaGnr",
+     "amount": "5514061128581446",
+     "decimals": 9,
+     "uiAmount": 5514061.128581446,
+     "uiAmountString": "5514061.128581446"
+    },
+    {
+     "address": "4isVvUkbADgXPPB9AhC3VfprPCu1pSQbZTTi7JnbHQ1R",
+     "amount": "5344181913916659",
+     "decimals": 9,
+     "uiAmount": 5344181.913916659,
+     "uiAmountString": "5344181.913916659"
+    }
+   ]
+  }
+ }
+}

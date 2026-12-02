@@ -1,0 +1,37 @@
+{
+ "_recorded": true,
+ "_recorded_at": "2026-12-02T04:58:32.745Z",
+ "request": {
+  "endpoint": "GET /onchain/networks/{network}/tokens/{token_address}/holders_chart",
+  "path": "/onchain/networks/solana/tokens/BZ3tMRgBkNaTCD52qLLAd8WFtMUnm7eR3vn5PXJWpump/holders_chart",
+  "params": {
+   "days": "7"
+  }
+ },
+ "response": {
+  "data": {
+   "id": "800c7b5f-f89e-40d9-8420-85ff8ae5351b",
+   "type": "token_holders_snapshot",
+   "attributes": {
+    "token_holders_list": [
+     [
+      "2026-12-02T04:26:23.728Z",
+      1050
+     ],
+     [
+      "2026-12-02T04:44:00.375Z",
+      3760
+     ]
+    ]
+   }
+  },
+  "meta": {
+   "token": {
+    "name": "POINTLESS COIN",
+    "symbol": "POINTLESS",
+    "coingecko_coin_id": null,
+    "address": "BZ3tMRgBkNaTCD52qLLAd8WFtMUnm7eR3vn5PXJWpump"
+   }
+  }
+ }
+}

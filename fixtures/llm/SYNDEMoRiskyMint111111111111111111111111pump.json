@@ -1,0 +1,23 @@
+{
+ "_synthetic": true,
+ "_note": "SYNTHETIC: hand-built from documented response shapes; values are invented for the offline demo.",
+ "response": {
+  "steps": [
+   {
+    "tool_calls": [
+     {
+      "id": "call_1",
+      "type": "function",
+      "function": {
+       "name": "get_pool_trades",
+       "arguments": "{\"pool_address\":\"SYNDEMoPooLRisky11111111111111111111111111\",\"min_usd\":500}"
+      }
+     }
+    ]
+   },
+   {
+    "content": "SYNRISK: risk HIGH\nAvoid: the issuer can still mint, freeze and tax this token, and CoinGecko's index has not caught up with the chain.\n- Mint and freeze authority are LIVE on-chain [E8], although CoinGecko reports both revoked [E1]: the chain read wins.\n- Token-2022 transfer fee of 5% plus a permanent delegate that can move anyone's tokens [E8].\n- Liquidity is only $89K [E2] against an FDV of $412K [E2].\n- Top 10 wallets hold 71.2% [E1]; the largest single wallet holds 31.5% [E6].\n- Price fell 38.4% in 24h with 530 sells vs 210 buys [E3].\n- In the big-trade sample, one wallet did most of the selling, 14 large sells in total.\n- Max drawdown of 66.2% in the last 24 hours [E5].\nCheck next: whether the authority wallet has minted since launch (Solscan, mint account history)."
+   }
+  ]
+ }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "groundtruth",
+  "version": "0.2.0",
+  "description": "Solana token due-diligence agent: every number in the memo is verified against an evidence ledger built from CoinGecko API + Solana RPC.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "groundtruth": "bin/groundtruth.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "demo": "node scripts/demo.js",
+    "demo:clean": "FIXTURES=1 node bin/groundtruth.js dd SYNDEMoCaLmMint1111111111111111111111111pump --out out",
+    "demo:scout": "FIXTURES=1 node bin/groundtruth.js scout --out out",
+    "demo:watch": "FIXTURES=1 node bin/groundtruth.js watch-demo",
+    "dd": "node bin/groundtruth.js dd",
+    "scout": "node bin/groundtruth.js scout",
+    "bot": "node bin/groundtruth.js bot",
+    "typecheck": "npx -y -p typescript@5 tsc -p jsconfig.json",
+    "demo:verifier": "FIXTURES=1 node bin/groundtruth.js dd SYNDEMoRiskyMint111111111111111111111111pump --llm fixture --out out",
+    "wallet": "node bin/groundtruth.js wallet"
+  }
+}

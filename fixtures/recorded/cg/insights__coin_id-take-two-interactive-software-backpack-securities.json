@@ -1,0 +1,13 @@
+{
+ "_recorded": true,
+ "_recorded_at": "2026-12-02T05:01:32.279Z",
+ "request": {
+  "endpoint": "GET /insights",
+  "path": "/insights",
+  "params": {
+   "coin_id": "take-two-interactive-software-backpack-securities",
+   "per_page": 5
+  }
+ },
+ "response": []
+}

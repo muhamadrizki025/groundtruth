@@ -1,0 +1,84 @@
+{
+ "_synthetic": true,
+ "_note": "SYNTHETIC: hand-built from documented response shapes; values are invented for the offline demo.",
+ "response": {
+  "jsonrpc": "2.0",
+  "result": {
+   "context": {
+    "slot": 300000000
+   },
+   "value": [
+    {
+     "address": "SYNDEMoClmAcctAz111111111111111111111111111",
+     "amount": "118000000000000",
+     "decimals": 6,
+     "uiAmount": 118000000,
+     "uiAmountString": "118000000"
+    },
+    {
+     "address": "SYNDEMoClmAcctA1111111111111111111111111111",
+     "amount": "41000000000000",
+     "decimals": 6,
+     "uiAmount": 41000000,
+     "uiAmountString": "41000000"
+    },
+    {
+     "address": "SYNDEMoClmAcctA2111111111111111111111111111",
+     "amount": "22000000000000",
+     "decimals": 6,
+     "uiAmount": 22000000,
+     "uiAmountString": "22000000"
+    },
+    {
+     "address": "SYNDEMoClmAcctA3111111111111111111111111111",
+     "amount": "15000000000000",
+     "decimals": 6,
+     "uiAmount": 15000000,
+     "uiAmountString": "15000000"
+    },
+    {
+     "address": "SYNDEMoClmAcctA4111111111111111111111111111",
+     "amount": "12000000000000",
+     "decimals": 6,
+     "uiAmount": 12000000,
+     "uiAmountString": "12000000"
+    },
+    {
+     "address": "SYNDEMoClmAcctA5111111111111111111111111111",
+     "amount": "10000000000000",
+     "decimals": 6,
+     "uiAmount": 10000000,
+     "uiAmountString": "10000000"
+    },
+    {
+     "address": "SYNDEMoClmAcctA6111111111111111111111111111",
+     "amount": "8000000000000",
+     "decimals": 6,
+     "uiAmount": 8000000,
+     "uiAmountString": "8000000"
+    },
+    {
+     "address": "SYNDEMoClmAcctA7111111111111111111111111111",
+     "amount": "6000000000000",
+     "decimals": 6,
+     "uiAmount": 6000000,
+     "uiAmountString": "6000000"
+    },
+    {
+     "address": "SYNDEMoClmAcctA8111111111111111111111111111",
+     "amount": "5000000000000",
+     "decimals": 6,
+     "uiAmount": 5000000,
+     "uiAmountString": "5000000"
+    },
+    {
+     "address": "SYNDEMoClmAcctA9111111111111111111111111111",
+     "amount": "4000000000000",
+     "decimals": 6,
+     "uiAmount": 4000000,
+     "uiAmountString": "4000000"
+    }
+   ]
+  }
+ }
+}

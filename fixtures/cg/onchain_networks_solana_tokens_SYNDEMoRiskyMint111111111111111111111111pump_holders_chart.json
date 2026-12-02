@@ -1,0 +1,27 @@
+{
+ "_synthetic": true,
+ "_note": "SYNTHETIC: hand-built from documented response shapes; values are invented for the offline demo.",
+ "response": {
+  "data": {
+   "id": "synthetic",
+   "type": "token_holders_snapshot",
+   "attributes": {
+    "token_holders_list": [
+     [
+      "2026-11-26T04:26:30Z",
+      120
+     ],
+     [
+      "2026-11-29T04:26:30Z",
+      300
+     ],
+     [
+      "2026-12-02T03:26:30Z",
+      412
+     ]
+    ]
+   }
+  },
+  "meta": {}
+ }
+}

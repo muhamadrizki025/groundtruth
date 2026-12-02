@@ -1,0 +1,246 @@
+{
+ "_recorded": true,
+ "_recorded_at": "2026-12-02T04:57:10.385Z",
+ "request": {
+  "method": "getMultipleAccounts",
+  "params": [
+   [
+    "51yZyDSnec4xnUv7XLRVYcDyV4x3wUtzrDcRaYbmQU5j",
+    "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+    "5LnceirzvTMr1Knv2gnw71iM96q35PEGeRZ7iRiXYzA7",
+    "8Mm46CsqxiyAputDUp2cXHg41HE3BfynTeMBDwzrMZQH",
+    "3B7XAQrLoEMDEGvX8569F9GRb9PcXXocJmj5wvhhei9z",
+    "DDrxSAP14UxBJ9Xz2EaqM9WSTuavX6SuBNtsDpiVhGr6",
+    "1tjoQzWg21ceMAhyLVs4s2Zc1Pm27mLTcJ9EfEFu7km",
+    "AVPKzX2QZ8E23SWR728yhMTnnqr9UjAZdgemfaE3qHg5",
+    "2Ejnns2Fd5gsZdFJbnkZmQEwbrgoiMc2ikKcS2z2Ps3e",
+    "Am8MAEorCMAKxphqjAz3Ff59NEwPm4W2eS3DQLi2B4hg",
+    "5oNhn2ESFHgg52xiEKBt93cEEnbsoUoekcxXsWpLbHUJ",
+    "F18jTyiQivKmuy3zYsJRjMBPgHab4is16betYFEY67WF",
+    "GBrURzmtWujJRTA3Bkvo7ZgWuZYLMMwPCwre7BejJXnK",
+    "9RpzaFh4J8F6Qg1gjnhrhSp9eXdVDjsesZXe53qp7ubB",
+    "F533MxEpGZdqDigTwnDgKYyTGN7n5CekCZr5Untqvv6q",
+    "AMMgF5EQA9sCinwyzRqfgq4tX5gTW6VFqmFxUzfQP4kX",
+    "4xLpwxgYuPwPvtQjE94RLS4WZ4aD8NJYYKr2AJk99Qdg",
+    "CJjCPXBnSt6wRoyi7wzcMj5NbWvmPtzxE2JpWDMTRxj4",
+    "CBEADkb8TZAXHjVE3zwad4L995GZE7rJcacJ7asebkVG",
+    "H9ukwfbFhqQF8wZNokPwe1ddT61HdDBoT5bXFvdD6f8D"
+   ],
+   {
+    "encoding": "jsonParsed",
+    "commitment": "confirmed"
+   }
+  ]
+ },
+ "response": {
+  "jsonrpc": "2.0",
+  "result": {
+   "context": {
+    "apiVersion": "4.4.2",
+    "slot": 476442216
+   },
+   "value": [
+    {
+     "data": [
+      "",
+      "base64"
+     ],
+     "executable": false,
+     "lamports": 4802716026785463,
+     "owner": "11111111111111111111111111111111",
+     "rentEpoch": 18446744073709552000,
+     "space": 0
+    },
+    {
+     "data": [
+      "",
+      "base64"
+     ],
+     "executable": false,
+     "lamports": 9300003432462336,
+     "owner": "11111111111111111111111111111111",
+     "rentEpoch": 18446744073709552000,
+     "space": 0
+    },
+    {
+     "data": [
+      "",
+      "base64"
+     ],
+     "executable": false,
+     "lamports": 30000000,
+     "owner": "11111111111111111111111111111111",
+     "rentEpoch": 18446744073709552000,
+     "space": 0
+    },
+    {
+     "data": [
+      "",
+      "base64"
+     ],
+     "executable": false,
+     "lamports": 720906180023729,
+     "owner": "11111111111111111111111111111111",
+     "rentEpoch": 18446744073709552000,
+     "space": 0
+    },
+    {
+     "data": [
+      "",
+      "base64"
+     ],
+     "executable": false,
+     "lamports": 132223643211252,
+     "owner": "11111111111111111111111111111111",
+     "rentEpoch": 18446744073709552000,
+     "space": 0
+    },
+    {
+     "data": [
+      "",
+      "base64"
+     ],
+     "executable": false,
+     "lamports": 718157841,
+     "owner": "11111111111111111111111111111111",
+     "rentEpoch": 18446744073709552000,
+     "space": 0
+    },
+    {
+     "data": [
+      "",
+      "base64"
+     ],
+     "executable": false,
+     "lamports": 74898000,
+     "owner": "11111111111111111111111111111111",
+     "rentEpoch": 18446744073709552000,
+     "space": 0
+    },
+    {
+     "data": [
+      "",
+      "base64"
+     ],
+     "executable": false,
+     "lamports": 104042851426599,
+     "owner": "11111111111111111111111111111111",
+     "rentEpoch": 18446744073709552000,
+     "space": 0
+    },
+    {
+     "data": [
+      "",
+      "base64"
+     ],
+     "executable": false,
+     "lamports": 103606958782019,
+     "owner": "11111111111111111111111111111111",
+     "rentEpoch": 18446744073709552000,
+     "space": 0
+    },
+    {
+     "data": [
+      "",
+      "base64"
+     ],
+     "executable": false,
+     "lamports": 10548552140606,
+     "owner": "11111111111111111111111111111111",
+     "rentEpoch": 18446744073709552000,
+     "space": 0
+    },
+    {
+     "data": [
+      "",
+      "base64"
+     ],
+     "executable": false,
+     "lamports": 50010000,
+     "owner": "11111111111111111111111111111111",
+     "rentEpoch": 18446744073709552000,
+     "space": 0
+    },
+    {
+     "data": [
+      "",
+      "base64"
+     ],
+     "executable": false,
+     "lamports": 97892188,
+     "owner": "11111111111111111111111111111111",
+     "rentEpoch": 18446744073709552000,
+     "space": 0
+    },
+    {
+     "data": [
+      "",
+      "base64"
+     ],
+     "executable": false,
+     "lamports": 357122169826376,
+     "owner": "11111111111111111111111111111111",
+     "rentEpoch": 18446744073709552000,
+     "space": 0
+    },
+    {
+     "data": [
+      "",
+      "base64"
+     ],
+     "executable": false,
+     "lamports": 74799000,
+     "owner": "11111111111111111111111111111111",
+     "rentEpoch": 18446744073709552000,
+     "space": 0
+    },
+    null,
+    {
+     "data": [
+      "",
+      "base64"
+     ],
+     "executable": false,
+     "lamports": 70760240,
+     "owner": "11111111111111111111111111111111",
+     "rentEpoch": 18446744073709552000,
+     "space": 0
+    },
+    {
+     "data": [
+      "",
+      "base64"
+     ],
+     "executable": false,
+     "lamports": 735917235517724,
+     "owner": "11111111111111111111111111111111",
+     "rentEpoch": 18446744073709552000,
+     "space": 0
+    },
+    {
+     "data": [
+      "",
+      "base64"
+     ],
+     "executable": false,
+     "lamports": 337406906968377,
+     "owner": "11111111111111111111111111111111",
+     "rentEpoch": 18446744073709552000,
+     "space": 0
+    },
+    {
+     "data": [
+      "",
+      "base64"
+     ],
+     "executable": false,
+     "lamports": 2396903635117043,
+     "owner": "11111111111111111111111111111111",
+     "rentEpoch": 18446744073709552000,
+     "space": 0
+    },
+    null
+   ]
+  }
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "_recorded": true,
+ "_recorded_at": "2026-12-02T04:26:16.791Z",
+ "request": {
+  "endpoint": "GET /onchain/networks/{network}/tokens/{address}/info",
+  "path": "/onchain/networks/solana/tokens/DhFb8TRjjeRPhRe9FohKiP9bhJpmb62CivkjVBgr2yFw/info",
+  "params": {}
+ },
+ "response": {
+  "data": {
+   "id": "solana_DhFb8TRjjeRPhRe9FohKiP9bhJpmb62CivkjVBgr2yFw",
+   "type": "token",
+   "attributes": {
+    "address": "DhFb8TRjjeRPhRe9FohKiP9bhJpmb62CivkjVBgr2yFw",
+    "name": "One Coin To Hold Forever",
+    "symbol": "Forever",
+    "decimals": 6,
+    "image_url": null,
+    "image": {
+     "thumb": null,
+     "small": null,
+     "large": null
+    },
+    "banner_image_url": null,
+    "coingecko_coin_id": null,
+    "websites": [],
+    "discord_url": null,
+    "farcaster_url": null,
+    "zora_url": null,
+    "telegram_handle": null,
+    "twitter_handle": "Raydium/status/2127981189084623278",
+    "description": null,
+    "gt_score": 5.4025974025974035,
+    "gt_score_details": {
+     "pool": 11.429,
+     "transaction": 0,
+     "creation": 0,
+     "info": 40,
+     "holders": 0
+    },
+    "gt_verified": false,
+    "categories": [],
+    "gt_category_ids": [],
+    "holders": {
+     "count": null,
+     "distribution_percentage": null,
+     "last_updated": null
+    },
+    "mint_authority": null,
+    "freeze_authority": null,
+    "is_honeypot": "unknown",
+    "is_nsfw": false,
+    "developer_address": null,
+    "developer_holding_percentage": null
+   }
+  }
+ }
+}

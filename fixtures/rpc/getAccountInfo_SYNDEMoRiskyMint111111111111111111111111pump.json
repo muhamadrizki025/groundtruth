@@ -1,0 +1,59 @@
+{
+ "_synthetic": true,
+ "_note": "SYNTHETIC: hand-built from documented response shapes; values are invented for the offline demo.",
+ "response": {
+  "jsonrpc": "2.0",
+  "result": {
+   "context": {
+    "slot": 300000000
+   },
+   "value": {
+    "data": {
+     "parsed": {
+      "info": {
+       "decimals": 6,
+       "freezeAuthority": "SYNDEMoAuthority1111111111111111111111111111",
+       "isInitialized": true,
+       "mintAuthority": "SYNDEMoAuthority1111111111111111111111111111",
+       "supply": "1000000000000000",
+       "extensions": [
+        {
+         "extension": "transferFeeConfig",
+         "state": {
+          "newerTransferFee": {
+           "epoch": 700,
+           "maximumFee": 1000000000000000,
+           "transferFeeBasisPoints": 500
+          },
+          "olderTransferFee": {
+           "epoch": 700,
+           "maximumFee": 1000000000000000,
+           "transferFeeBasisPoints": 500
+          },
+          "transferFeeConfigAuthority": "SYNDEMoAuthority1111111111111111111111111111",
+          "withdrawWithheldAuthority": "SYNDEMoAuthority1111111111111111111111111111",
+          "withheldAmount": 0
+         }
+        },
+        {
+         "extension": "permanentDelegate",
+         "state": {
+          "delegate": "SYNDEMoAuthority1111111111111111111111111111"
+         }
+        }
+       ]
+      },
+      "type": "mint"
+     },
+     "program": "spl-token-2022",
+     "space": 82
+    },
+    "executable": false,
+    "lamports": 1461600,
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "rentEpoch": 0,
+    "space": 82
+   }
+  }
+ }
+}

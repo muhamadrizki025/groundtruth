@@ -1,0 +1,36 @@
+{
+ "_synthetic": true,
+ "_note": "SYNTHETIC: hand-built from documented response shapes; values are invented for the offline demo.",
+ "response": {
+  "data": {
+   "id": "solana_SYNDEMoCaLmMint1111111111111111111111111pump",
+   "type": "token",
+   "attributes": {
+    "address": "SYNDEMoCaLmMint1111111111111111111111111pump",
+    "name": "Synthetic Calm Demo",
+    "symbol": "SYNCALM",
+    "decimals": 6,
+    "total_supply": "1000000000000000",
+    "normalized_total_supply": "1000000000",
+    "price_usd": "0.0213",
+    "fdv_usd": "21300000",
+    "total_reserve_in_usd": "420000",
+    "volume_usd": {
+     "h24": "615000"
+    },
+    "market_cap_usd": null,
+    "last_trade_timestamp": "1796185470"
+   },
+   "relationships": {
+    "top_pools": {
+     "data": [
+      {
+       "id": "solana_SYNDEMoPooLCaLm111111111111111111111111111",
+       "type": "pool"
+      }
+     ]
+    }
+   }
+  }
+ }
+}

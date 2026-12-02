@@ -1,0 +1,107 @@
+{
+ "_recorded": true,
+ "_recorded_at": "2026-12-02T05:01:31.544Z",
+ "request": {
+  "method": "getAccountInfo",
+  "params": [
+   "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+   {
+    "encoding": "jsonParsed",
+    "commitment": "confirmed"
+   }
+  ]
+ },
+ "response": {
+  "jsonrpc": "2.0",
+  "result": {
+   "context": {
+    "apiVersion": "4.4.2",
+    "slot": 476443425
+   },
+   "value": {
+    "data": {
+     "parsed": {
+      "info": {
+       "decimals": 6,
+       "extensions": [
+        {
+         "extension": "metadataPointer",
+         "state": {
+          "authority": "2cVYpagTt7ZGc3mmTXBa7fAznUtx5DUu6aCq8uVDaf4a",
+          "metadataAddress": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo"
+         }
+        },
+        {
+         "extension": "permanentDelegate",
+         "state": {
+          "delegate": "2cVYpagTt7ZGc3mmTXBa7fAznUtx5DUu6aCq8uVDaf4a"
+         }
+        },
+        {
+         "extension": "defaultAccountState",
+         "state": {
+          "accountState": "initialized"
+         }
+        },
+        {
+         "extension": "pausableConfig",
+         "state": {
+          "authority": "2cVYpagTt7ZGc3mmTXBa7fAznUtx5DUu6aCq8uVDaf4a",
+          "paused": false
+         }
+        },
+        {
+         "extension": "confidentialTransferMint",
+         "state": {
+          "auditorElgamalPubkey": null,
+          "authority": "2cVYpagTt7ZGc3mmTXBa7fAznUtx5DUu6aCq8uVDaf4a",
+          "autoApproveNewAccounts": false
+         }
+        },
+        {
+         "extension": "transferHook",
+         "state": {
+          "authority": "2cVYpagTt7ZGc3mmTXBa7fAznUtx5DUu6aCq8uVDaf4a",
+          "programId": null
+         }
+        },
+        {
+         "extension": "scaledUiAmountConfig",
+         "state": {
+          "authority": "CwWGWmE3MLyRmFiLkVsZU9oDyWhF3XtULciqTjj2bNkv",
+          "multiplier": "1",
+          "newMultiplier": "1",
+          "newMultiplierEffectiveTimestamp": 0
+         }
+        },
+        {
+         "extension": "tokenMetadata",
+         "state": {
+          "additionalMetadata": [],
+          "mint": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+          "name": "Take-Two Interactive Software - Backpack Securities",
+          "symbol": "TTWO",
+          "updateAuthority": "2cVYpagTt7ZGc3mmTXBa7fAznUtx5DUu6aCq8uVDaf4a",
+          "uri": "https://trek-labs.github.io/heart-metadata/stocks/ttwo.us.json"
+         }
+        }
+       ],
+       "freezeAuthority": "2cVYpagTt7ZGc3mmTXBa7fAznUtx5DUu6aCq8uVDaf4a",
+       "isInitialized": true,
+       "mintAuthority": "CwWGWmE3MLyRmFiLkVsZU9oDyWhF3XtULciqTjj2bNkv",
+       "supply": "16114533571"
+      },
+      "type": "mint"
+     },
+     "program": "spl-token-2022",
+     "space": 710
+    },
+    "executable": false,
+    "lamports": 7447720,
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "rentEpoch": 18446744073709552000,
+    "space": 710
+   }
+  }
+ }
+}

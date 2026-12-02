@@ -1,0 +1,64 @@
+{
+ "_recorded": true,
+ "_recorded_at": "2026-12-02T04:58:32.617Z",
+ "request": {
+  "method": "getAccountInfo",
+  "params": [
+   "BZ3tMRgBkNaTCD52qLLAd8WFtMUnm7eR3vn5PXJWpump",
+   {
+    "encoding": "jsonParsed",
+    "commitment": "confirmed"
+   }
+  ]
+ },
+ "response": {
+  "jsonrpc": "2.0",
+  "result": {
+   "context": {
+    "apiVersion": "4.4.2",
+    "slot": 476442598
+   },
+   "value": {
+    "data": {
+     "parsed": {
+      "info": {
+       "decimals": 6,
+       "extensions": [
+        {
+         "extension": "metadataPointer",
+         "state": {
+          "authority": null,
+          "metadataAddress": "BZ3tMRgBkNaTCD52qLLAd8WFtMUnm7eR3vn5PXJWpump"
+         }
+        },
+        {
+         "extension": "tokenMetadata",
+         "state": {
+          "additionalMetadata": [],
+          "mint": "BZ3tMRgBkNaTCD52qLLAd8WFtMUnm7eR3vn5PXJWpump",
+          "name": "POINTLESS COIN",
+          "symbol": "POINTLESS",
+          "updateAuthority": null,
+          "uri": "https://ipfs.io/ipfs/bafkreihrijltkyei4ui6djia45v4po3i3jf57jvyo77e76yzd6acxwgfni"
+         }
+        }
+       ],
+       "freezeAuthority": null,
+       "isInitialized": true,
+       "mintAuthority": null,
+       "supply": "993990341987892"
+      },
+      "type": "mint"
+     },
+     "program": "spl-token-2022",
+     "space": 421
+    },
+    "executable": false,
+    "lamports": 2788920,
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "rentEpoch": 18446744073709552000,
+    "space": 421
+   }
+  }
+ }
+}

@@ -1,0 +1,357 @@
+{
+ "_recorded": true,
+ "_recorded_at": "2026-12-02T04:25:44.363Z",
+ "request": {
+  "endpoint": "GET /onchain/networks/{network}/tokens/{address}",
+  "path": "/onchain/networks/solana/tokens/GeGrjnLfeHs5snvTRrVZMcHjtKbceiZ5iLa2m8Uvpump",
+  "params": {
+   "include": "top_pools"
+  }
+ },
+ "response": {
+  "data": {
+   "id": "solana_GeGrjnLfeHs5snvTRrVZMcHjtKbceiZ5iLa2m8Uvpump",
+   "type": "token",
+   "attributes": {
+    "address": "GeGrjnLfeHs5snvTRrVZMcHjtKbceiZ5iLa2m8Uvpump",
+    "name": "BuffettCoin",
+    "symbol": "BUFFETT",
+    "decimals": 6,
+    "image_url": "https://assets.geckoterminal.com/c5aw97gbb7x6om04lofz6w38mpcb",
+    "coingecko_coin_id": null,
+    "total_supply": "1000000000000000.0",
+    "normalized_total_supply": "1000000000.0",
+    "price_usd": "0.00009609857828",
+    "fdv_usd": "96098.5782772097",
+    "total_reserve_in_usd": "22421.0538796322432016363579183",
+    "volume_usd": {
+     "h24": "6830461.4427306"
+    },
+    "market_cap_usd": null,
+    "launchpad_details": {
+     "graduation_percentage": 100,
+     "completed": true,
+     "completed_at": "2026-12-01T23:06:18.000Z",
+     "migrated_destination_pool_address": "HbF4gZka29r4tdUf7eJ17i3HfcfrzfK4rfTNGGtN8y4j"
+    }
+   },
+   "relationships": {
+    "top_pools": {
+     "data": [
+      {
+       "id": "solana_HbF4gZka29r4tdUf7eJ17i3HfcfrzfK4rfTNGGtN8y4j",
+       "type": "pool"
+      },
+      {
+       "id": "solana_56j4RiC6qjXfNMqZtPAQaUxKipuXTGtDpoUpRFeo1Q3e",
+       "type": "pool"
+      },
+      {
+       "id": "solana_Bn1GqMYadQJGL1e8AGhycarsiJGKni8tgdbzjDGvLzCE",
+       "type": "pool"
+      }
+     ]
+    }
+   }
+  },
+  "included": [
+   {
+    "id": "solana_HbF4gZka29r4tdUf7eJ17i3HfcfrzfK4rfTNGGtN8y4j",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.000096098578277209693358349652611099392347111153445792270480235424",
+     "base_token_price_native_currency": "0.00000138860071939575",
+     "quote_token_price_usd": "573.40551051987011197547825647894246069334003983814473218058884",
+     "quote_token_price_native_currency": "7.87103365384615",
+     "base_token_price_quote_token": "0.0000001764191059",
+     "quote_token_price_base_token": "5668320.30540156",
+     "address": "HbF4gZka29r4tdUf7eJ17i3HfcfrzfK4rfTNGGtN8y4j",
+     "name": "BUFFETT / BRK.Bx",
+     "pool_created_at": "2026-12-01T23:06:18Z",
+     "token_price_usd": "0.000096098578277209693358349652611099392347111153445792270480235424",
+     "fdv_usd": "94512.60977",
+     "market_cap_usd": null,
+     "price_change_percentage": {
+      "m5": "-20.02",
+      "m15": "-26.63",
+      "m30": "-30.27",
+      "h1": "-25.74",
+      "h6": "-0.03",
+      "h24": "-0.03"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 133,
+       "sells": 47,
+       "buyers": 82,
+       "sellers": 39,
+       "unique_traders": 117
+      },
+      "m15": {
+       "buys": 248,
+       "sells": 149,
+       "buyers": 128,
+       "sellers": 116,
+       "unique_traders": 218
+      },
+      "m30": {
+       "buys": 417,
+       "sells": 282,
+       "buyers": 198,
+       "sellers": 192,
+       "unique_traders": 328
+      },
+      "h1": {
+       "buys": 1291,
+       "sells": 1017,
+       "buyers": 434,
+       "sellers": 512,
+       "unique_traders": 737
+      },
+      "h6": {
+       "buys": 44226,
+       "sells": 36372,
+       "buyers": 9411,
+       "sellers": 8091,
+       "unique_traders": 10736
+      },
+      "h24": {
+       "buys": 44226,
+       "sells": 36372,
+       "buyers": 9411,
+       "sellers": 8091,
+       "unique_traders": 10736
+      }
+     },
+     "volume_usd": {
+      "m5": "6933.5266829407",
+      "m15": "16800.5342930927",
+      "m30": "30738.8855835828",
+      "h1": "115848.966792028",
+      "h6": "5703579.90508086",
+      "h24": "5703579.90508086"
+     },
+     "reserve_in_usd": "28298.8696"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "solana_GeGrjnLfeHs5snvTRrVZMcHjtKbceiZ5iLa2m8Uvpump",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "solana_Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "pumpswap",
+       "type": "dex"
+      }
+     }
+    }
+   },
+   {
+    "id": "solana_56j4RiC6qjXfNMqZtPAQaUxKipuXTGtDpoUpRFeo1Q3e",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.000101050499337069917469924206435043237892253635840662649850737572",
+     "base_token_price_native_currency": "0.00000137740226853445",
+     "quote_token_price_usd": "72.771458292951088797552274773196003576271371524",
+     "quote_token_price_native_currency": "1.0",
+     "base_token_price_quote_token": "0.000001377402269",
+     "quote_token_price_base_token": "726004.321935665",
+     "address": "56j4RiC6qjXfNMqZtPAQaUxKipuXTGtDpoUpRFeo1Q3e",
+     "name": "BUFFETT / SOL",
+     "pool_created_at": "2026-12-01T23:07:38Z",
+     "token_price_usd": "0.000101050499337069917469924206435043237892253635840662649850737572",
+     "fdv_usd": "86488.8921",
+     "market_cap_usd": null,
+     "price_change_percentage": {
+      "m5": "-23.1",
+      "m15": "-25.5",
+      "m30": "-31.18",
+      "h1": "-37.44",
+      "h6": "-69.29",
+      "h24": "-69.29"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 0,
+       "sells": 12,
+       "buyers": 0,
+       "sellers": 12,
+       "unique_traders": 12
+      },
+      "m15": {
+       "buys": 5,
+       "sells": 16,
+       "buyers": 5,
+       "sellers": 15,
+       "unique_traders": 20
+      },
+      "m30": {
+       "buys": 11,
+       "sells": 23,
+       "buyers": 11,
+       "sellers": 20,
+       "unique_traders": 30
+      },
+      "h1": {
+       "buys": 93,
+       "sells": 102,
+       "buyers": 65,
+       "sellers": 68,
+       "unique_traders": 122
+      },
+      "h6": {
+       "buys": 2814,
+       "sells": 2551,
+       "buyers": 1004,
+       "sellers": 828,
+       "unique_traders": 1500
+      },
+      "h24": {
+       "buys": 2814,
+       "sells": 2551,
+       "buyers": 1004,
+       "sellers": 828,
+       "unique_traders": 1500
+      }
+     },
+     "volume_usd": {
+      "m5": "479.7214242901",
+      "m15": "744.1216560466",
+      "m30": "1243.074387071",
+      "h1": "7809.356546298",
+      "h6": "518071.714098523",
+      "h24": "518071.714098523"
+     },
+     "reserve_in_usd": "4924.4916"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "solana_GeGrjnLfeHs5snvTRrVZMcHjtKbceiZ5iLa2m8Uvpump",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "solana_So11111111111111111111111111111111111111112",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "meteora",
+       "type": "dex"
+      }
+     }
+    }
+   },
+   {
+    "id": "solana_Bn1GqMYadQJGL1e8AGhycarsiJGKni8tgdbzjDGvLzCE",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.00009683227393975891259956870207442993784552762153249506140154147",
+     "base_token_price_native_currency": "0.00000136376565615931",
+     "quote_token_price_usd": "72.783127663924558071680382298802559534909847217",
+     "quote_token_price_native_currency": "1.0",
+     "base_token_price_quote_token": "0.000001363765656",
+     "quote_token_price_base_token": "733263.80927955",
+     "address": "Bn1GqMYadQJGL1e8AGhycarsiJGKni8tgdbzjDGvLzCE",
+     "name": "BUFFETT / SOL",
+     "pool_created_at": "2026-12-01T23:39:59Z",
+     "token_price_usd": "0.00009683227393975891259956870207442993784552762153249506140154147",
+     "fdv_usd": "91380.54169",
+     "market_cap_usd": null,
+     "price_change_percentage": {
+      "m5": "-22.95",
+      "m15": "-26.52",
+      "m30": "-32.48",
+      "h1": "-28.79",
+      "h6": "-87.74",
+      "h24": "-87.74"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 7,
+       "sells": 25,
+       "buyers": 7,
+       "sellers": 21,
+       "unique_traders": 28
+      },
+      "m15": {
+       "buys": 30,
+       "sells": 44,
+       "buyers": 27,
+       "sellers": 36,
+       "unique_traders": 58
+      },
+      "m30": {
+       "buys": 60,
+       "sells": 74,
+       "buyers": 51,
+       "sellers": 55,
+       "unique_traders": 94
+      },
+      "h1": {
+       "buys": 204,
+       "sells": 184,
+       "buyers": 126,
+       "sellers": 119,
+       "unique_traders": 203
+      },
+      "h6": {
+       "buys": 5307,
+       "sells": 4357,
+       "buyers": 1833,
+       "sellers": 1644,
+       "unique_traders": 2806
+      },
+      "h24": {
+       "buys": 5307,
+       "sells": 4357,
+       "buyers": 1833,
+       "sellers": 1644,
+       "unique_traders": 2806
+      }
+     },
+     "volume_usd": {
+      "m5": "146.498968166",
+      "m15": "503.8749046607",
+      "m30": "984.7278414616",
+      "h1": "6383.0331832588",
+      "h6": "454511.311112162",
+      "h24": "454511.311112162"
+     },
+     "reserve_in_usd": "1621.3084"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "solana_GeGrjnLfeHs5snvTRrVZMcHjtKbceiZ5iLa2m8Uvpump",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "solana_So11111111111111111111111111111111111111112",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "meteora",
+       "type": "dex"
+      }
+     }
+    }
+   }
+  ]
+ }
+}

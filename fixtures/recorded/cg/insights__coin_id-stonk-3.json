@@ -1,0 +1,54 @@
+{
+ "_recorded": true,
+ "_recorded_at": "2026-12-02T05:01:32.265Z",
+ "request": {
+  "endpoint": "GET /insights",
+  "path": "/insights",
+  "params": {
+   "coin_id": "stonk-3",
+   "per_page": 5
+  }
+ },
+ "response": [
+  {
+   "title": "STONK Reports 23% Token Supply Burned",
+   "description": "The STONK account announced that 23% of its total token supply has been burned. Details regarding the timing or the specific burn mechanism were not provided.",
+   "related_coin_ids": [
+    "stonk-3"
+   ],
+   "posted_at": "2026-11-25T17:56:10.370836Z"
+  },
+  {
+   "title": "Stonk Launchpad Faces Accusations of Over $43M Fee Extraction",
+   "description": "The Stonk launchpad team is accused of extracting over $43 million in fees, with the project labeled an \"extraction play.\" Solana-affiliated accounts and Raydium face criticism for promoting Stonk without due diligence.",
+   "related_coin_ids": [
+    "stonk-3"
+   ],
+   "posted_at": "2026-11-16T00:55:47.508971Z"
+  },
+  {
+   "title": "STONK Reports Daily Trading Volume and Revenue Figures",
+   "description": "STONK registered a daily trading volume of $16.9 million. The project also generated $43,800 in daily revenue, with $26,600 spent on buybacks the prior day.",
+   "related_coin_ids": [
+    "stonk-3"
+   ],
+   "posted_at": "2026-11-12T19:55:49.979018Z"
+  },
+  {
+   "title": "STONK Cited as Major Beneficiary of Solana Platform Fees",
+   "description": "Solana memecoin platforms reported $1.5B in trading fees year-to-date, retaining ~$676M. STONK is a key beneficiary, with noted buyback activity and significant holder positions.",
+   "related_coin_ids": [
+    "stonk-3"
+   ],
+   "posted_at": "2026-11-10T12:56:33.615842Z"
+  },
+  {
+   "title": "STONK Holder Rewards Reported by Community",
+   "description": "Community posts and screenshots report large Stonk holder rewards. One wallet allegedly received ~$697.6k, another ~$99.5k, reflecting material fee-to-holder distributions based on community evidence.",
+   "related_coin_ids": [
+    "stonk-3"
+   ],
+   "posted_at": "2026-11-10T01:56:09.022706Z"
+  }
+ ]
+}

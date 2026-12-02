@@ -1,0 +1,36 @@
+{
+ "_synthetic": true,
+ "_note": "SYNTHETIC: hand-built from documented response shapes; values are invented for the offline demo.",
+ "response": {
+  "data": {
+   "id": "solana_SYNDEMoRiskyMint111111111111111111111111pump",
+   "type": "token",
+   "attributes": {
+    "address": "SYNDEMoRiskyMint111111111111111111111111pump",
+    "name": "Synthetic Risky Demo",
+    "symbol": "SYNRISK",
+    "decimals": 6,
+    "total_supply": "1000000000000000",
+    "normalized_total_supply": "1000000000",
+    "price_usd": "0.000412",
+    "fdv_usd": "412000",
+    "total_reserve_in_usd": "8900",
+    "volume_usd": {
+     "h24": "154000"
+    },
+    "market_cap_usd": null,
+    "last_trade_timestamp": "1796185470"
+   },
+   "relationships": {
+    "top_pools": {
+     "data": [
+      {
+       "id": "solana_SYNDEMoPooLRisky11111111111111111111111111",
+       "type": "pool"
+      }
+     ]
+    }
+   }
+  }
+ }
+}

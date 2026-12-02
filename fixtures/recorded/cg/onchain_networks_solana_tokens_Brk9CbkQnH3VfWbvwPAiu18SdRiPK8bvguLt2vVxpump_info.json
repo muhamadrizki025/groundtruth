@@ -1,0 +1,62 @@
+{
+ "_recorded": true,
+ "_recorded_at": "2026-12-02T04:26:16.783Z",
+ "request": {
+  "endpoint": "GET /onchain/networks/{network}/tokens/{address}/info",
+  "path": "/onchain/networks/solana/tokens/Brk9CbkQnH3VfWbvwPAiu18SdRiPK8bvguLt2vVxpump/info",
+  "params": {}
+ },
+ "response": {
+  "data": {
+   "id": "solana_Brk9CbkQnH3VfWbvwPAiu18SdRiPK8bvguLt2vVxpump",
+   "type": "token",
+   "attributes": {
+    "address": "Brk9CbkQnH3VfWbvwPAiu18SdRiPK8bvguLt2vVxpump",
+    "name": "Holmes Glove",
+    "symbol": "HOLGLOVE",
+    "decimals": 9,
+    "image_url": "https://assets.geckoterminal.com/72i95v81meq1vv14bhvnmgbpiklg",
+    "image": {
+     "thumb": "https://assets.geckoterminal.com/75z51mmvnxd9gf9kcerl04zmo9jf",
+     "small": "https://assets.geckoterminal.com/rml0g8d4wfaeev479x9hsmpuckhj",
+     "large": "https://assets.geckoterminal.com/72i95v81meq1vv14bhvnmgbpiklg"
+    },
+    "banner_image_url": null,
+    "coingecko_coin_id": null,
+    "websites": [],
+    "discord_url": null,
+    "farcaster_url": null,
+    "zora_url": null,
+    "telegram_handle": null,
+    "twitter_handle": null,
+    "description": "The Dodgers' reported two-year agreement with pitcher Holmes worth $34 million inspires a baseball glove with its own personality.",
+    "gt_score": 7.688311688311689,
+    "gt_score_details": {
+     "pool": 22.857,
+     "transaction": 0,
+     "creation": 0,
+     "info": 20,
+     "holders": 0
+    },
+    "gt_verified": false,
+    "categories": [
+     "Pump Fun"
+    ],
+    "gt_category_ids": [
+     "pump-fun"
+    ],
+    "holders": {
+     "count": null,
+     "distribution_percentage": null,
+     "last_updated": null
+    },
+    "mint_authority": null,
+    "freeze_authority": null,
+    "is_honeypot": "unknown",
+    "is_nsfw": false,
+    "developer_address": null,
+    "developer_holding_percentage": null
+   }
+  }
+ }
+}

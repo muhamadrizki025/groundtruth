@@ -1,0 +1,266 @@
+{
+ "_recorded": true,
+ "_recorded_at": "2026-12-02T04:51:15.168Z",
+ "request": {
+  "method": "getMultipleAccounts",
+  "params": [
+   [
+    "bLz3cvWMGW4p3cMwKwyNcsTsyFKxDeSSx9gs129sJW1",
+    "6TZvhhxkfossurREsGVPqQVKD5NKoss2qY2oV5A8awHj",
+    "BfJorkLbPhWM7BCRXk4SYX1vmSCN7PsKrc5rBUrsi2iY",
+    "AnTaq6Cyj1WekAXJshVgWyW98s6Y9QVbiGEcvT61CZ59",
+    "8h6BWCChB8VgqF4roi6yRpxNPQpCStiikAPyWRPWhUe5",
+    "Dkrxwtnn5q8LESvEB8C1tFVAWHocKJuuy5g26Y8BNZSC",
+    "DqBPtQbJC6EibdrMcdKMPXGTU1E1Bd3fttScsJHLr7e2",
+    "GPBoc7Y6N6zt3mCchf2TzhB3oDdUhsGDwF4AKJdcamot",
+    "2sxgYHDh9M84DTKjkxXLEfG3zvPtgj5dstJ7zS8vafr4",
+    "98jKVQvK7LuVLQzBxpHfigHXyMaYuu2rmG4H1nMovh8m",
+    "AV3JYejbwYJet4T1WzBoCipZMuwaC41GVKrhv7Kp1QQ",
+    "Et1pJbvctSJTxNRJLGWzriVL3RQmF72jMmPvqsKNEMxy",
+    "HYTD5qKnsTqpDoJ4RsJjbNmGkzKuWMiS1yt3xE5u1rGR",
+    "613R6HuuvSBCjy3GPyDk6ndiuXABxcpA9fDC3qSC25kz",
+    "Cxac2qJsC3T2pSRw7oiBefrG4f6g8vp2f1HZLGTztyX3",
+    "ADtAQa4DxzMbDWRrP9irAPK5MzVn2XRtAVwRAi4ovQBY",
+    "3b6zo2vcTYJ98PBjyZxu6HK5HKbLr1jcMnQt71Pv588o",
+    "23KeeNrR4CriC8LgAcoq9skr4pRNJrYMRKYMgQPgMimx",
+    "93KNrBCAXbRecAdEnMDBwssypYkTUwn3agG82daRgnDm",
+    "FoEqcEY7ftDt3cBycnga9YD7sQ9k931B4pmt6cs9samS"
+   ],
+   {
+    "encoding": "jsonParsed",
+    "commitment": "confirmed"
+   }
+  ]
+ },
+ "response": {
+  "jsonrpc": "2.0",
+  "result": {
+   "context": {
+    "apiVersion": "4.4.2",
+    "slot": 476440560
+   },
+   "value": [
+    {
+     "data": [
+      "",
+      "base64"
+     ],
+     "executable": false,
+     "lamports": 10000000,
+     "owner": "11111111111111111111111111111111",
+     "rentEpoch": 18446744073709552000,
+     "space": 0
+    },
+    {
+     "data": [
+      "8ZptBBGxbbz/AACqu1YiOKsyoV74N4G61XumwG4P+Y/5BHpDTgfwH9zyWpzKt7jzlPhTNY66nKqZqAjjGeNGmzwqqqHQSvWGm0m/BpuIV/6rgYT7aH9jRhjANdrEOdwa6ztVmKDwAAAAAAGv3g9b5yHmiwcMDbOFqTG3OlHf4jLKGW3u5kZG6I6oqGTEWgHRxcAB33AZ76RyA0uIZqJlWBZSJoVg1WobqFKZADayWLb+fEGqUfxIuA3qFdp2cpSiqu9R901Vo6exavrsQmtZ0AMAAAjMV8yhhfcovhaB/89bS24q4jPZu9LrP+HSjiq0IFfmAADjY0cSBAAAAAAAAAAAAAAAAAAAAAAAAAAAANtjJwAAAAAACnqvBQAAAAAAAAAAAAAAAAAAAAAAAA==",
+      "base64"
+     ],
+     "executable": false,
+     "lamports": 2179320,
+     "owner": "pAMMBay6oceH9fJKBRHGP5D4bD4sWpmSwMn52FMfXEA",
+     "rentEpoch": 18446744073709552000,
+     "space": 301
+    },
+    {
+     "data": [
+      "",
+      "base64"
+     ],
+     "executable": false,
+     "lamports": 10000000,
+     "owner": "11111111111111111111111111111111",
+     "rentEpoch": 18446744073709552000,
+     "space": 0
+    },
+    {
+     "data": [
+      "",
+      "base64"
+     ],
+     "executable": false,
+     "lamports": 10000000,
+     "owner": "11111111111111111111111111111111",
+     "rentEpoch": 18446744073709552000,
+     "space": 0
+    },
+    {
+     "data": [
+      "",
+      "base64"
+     ],
+     "executable": false,
+     "lamports": 10000000,
+     "owner": "11111111111111111111111111111111",
+     "rentEpoch": 18446744073709552000,
+     "space": 0
+    },
+    {
+     "data": [
+      "",
+      "base64"
+     ],
+     "executable": false,
+     "lamports": 10000000,
+     "owner": "11111111111111111111111111111111",
+     "rentEpoch": 18446744073709552000,
+     "space": 0
+    },
+    {
+     "data": [
+      "",
+      "base64"
+     ],
+     "executable": false,
+     "lamports": 76942408447,
+     "owner": "11111111111111111111111111111111",
+     "rentEpoch": 18446744073709552000,
+     "space": 0
+    },
+    {
+     "data": [
+      "",
+      "base64"
+     ],
+     "executable": false,
+     "lamports": 84815787207,
+     "owner": "11111111111111111111111111111111",
+     "rentEpoch": 18446744073709552000,
+     "space": 0
+    },
+    {
+     "data": [
+      "",
+      "base64"
+     ],
+     "executable": false,
+     "lamports": 123253986,
+     "owner": "11111111111111111111111111111111",
+     "rentEpoch": 18446744073709552000,
+     "space": 0
+    },
+    {
+     "data": [
+      "",
+      "base64"
+     ],
+     "executable": false,
+     "lamports": 221927745,
+     "owner": "11111111111111111111111111111111",
+     "rentEpoch": 18446744073709552000,
+     "space": 0
+    },
+    {
+     "data": [
+      "",
+      "base64"
+     ],
+     "executable": false,
+     "lamports": 491325173,
+     "owner": "11111111111111111111111111111111",
+     "rentEpoch": 18446744073709552000,
+     "space": 0
+    },
+    {
+     "data": [
+      "",
+      "base64"
+     ],
+     "executable": false,
+     "lamports": 378017833,
+     "owner": "11111111111111111111111111111111",
+     "rentEpoch": 18446744073709552000,
+     "space": 0
+    },
+    {
+     "data": [
+      "",
+      "base64"
+     ],
+     "executable": false,
+     "lamports": 346457349,
+     "owner": "11111111111111111111111111111111",
+     "rentEpoch": 18446744073709552000,
+     "space": 0
+    },
+    {
+     "data": [
+      "",
+      "base64"
+     ],
+     "executable": false,
+     "lamports": 323248750,
+     "owner": "11111111111111111111111111111111",
+     "rentEpoch": 18446744073709552000,
+     "space": 0
+    },
+    {
+     "data": [
+      "",
+      "base64"
+     ],
+     "executable": false,
+     "lamports": 226263066,
+     "owner": "11111111111111111111111111111111",
+     "rentEpoch": 18446744073709552000,
+     "space": 0
+    },
+    {
+     "data": [
+      "",
+      "base64"
+     ],
+     "executable": false,
+     "lamports": 196442501,
+     "owner": "11111111111111111111111111111111",
+     "rentEpoch": 18446744073709552000,
+     "space": 0
+    },
+    {
+     "data": [
+      "",
+      "base64"
+     ],
+     "executable": false,
+     "lamports": 627386390,
+     "owner": "11111111111111111111111111111111",
+     "rentEpoch": 18446744073709552000,
+     "space": 0
+    },
+    {
+     "data": [
+      "",
+      "base64"
+     ],
+     "executable": false,
+     "lamports": 167849435,
+     "owner": "11111111111111111111111111111111",
+     "rentEpoch": 18446744073709552000,
+     "space": 0
+    },
+    {
+     "data": [
+      "",
+      "base64"
+     ],
+     "executable": false,
+     "lamports": 101474816,
+     "owner": "11111111111111111111111111111111",
+     "rentEpoch": 18446744073709552000,
+     "space": 0
+    },
+    {
+     "data": [
+      "",
+      "base64"
+     ],
+     "executable": false,
+     "lamports": 1034598156,
+     "owner": "11111111111111111111111111111111",
+     "rentEpoch": 18446744073709552000,
+     "space": 0
+    }
+   ]
+  }
+ }
+}

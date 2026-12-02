@@ -1,0 +1,8 @@
+{
+ "_synthetic": true,
+ "_note": "SYNTHETIC: hand-built from documented response shapes; values are invented for the offline demo.",
+ "status": 404,
+ "response": {
+  "error": "coin not found"
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "_recorded": true,
+ "_recorded_at": "2026-12-02T04:25:44.528Z",
+ "request": {
+  "method": "getAccountInfo",
+  "params": [
+   "GeGrjnLfeHs5snvTRrVZMcHjtKbceiZ5iLa2m8Uvpump",
+   {
+    "encoding": "jsonParsed",
+    "commitment": "confirmed"
+   }
+  ]
+ },
+ "response": {
+  "jsonrpc": "2.0",
+  "result": {
+   "context": {
+    "apiVersion": "4.4.2",
+    "slot": 476433417
+   },
+   "value": {
+    "data": {
+     "parsed": {
+      "info": {
+       "decimals": 6,
+       "extensions": [
+        {
+         "extension": "metadataPointer",
+         "state": {
+          "authority": null,
+          "metadataAddress": "GeGrjnLfeHs5snvTRrVZMcHjtKbceiZ5iLa2m8Uvpump"
+         }
+        },
+        {
+         "extension": "tokenMetadata",
+         "state": {
+          "additionalMetadata": [],
+          "mint": "GeGrjnLfeHs5snvTRrVZMcHjtKbceiZ5iLa2m8Uvpump",
+          "name": "BuffettCoin",
+          "symbol": "BUFFETT",
+          "updateAuthority": null,
+          "uri": "https://metadata.j7tracker.io/metadata/bbac425cb7964ae0.json"
+         }
+        }
+       ],
+       "freezeAuthority": null,
+       "isInitialized": true,
+       "mintAuthority": null,
+       "supply": "992743228361122"
+      },
+      "type": "mint"
+     },
+     "program": "spl-token-2022",
+     "space": 396
+    },
+    "executable": false,
+    "lamports": 2661920,
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "rentEpoch": 18446744073709552000,
+    "space": 396
+   }
+  }
+ }
+}

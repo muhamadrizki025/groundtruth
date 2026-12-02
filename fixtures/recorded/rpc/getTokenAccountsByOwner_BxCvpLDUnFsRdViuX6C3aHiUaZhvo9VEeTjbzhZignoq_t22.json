@@ -1,0 +1,567 @@
+{
+ "_recorded": true,
+ "_recorded_at": "2026-12-02T05:01:33.034Z",
+ "request": {
+  "method": "getTokenAccountsByOwner",
+  "params": [
+   "BxCvpLDUnFsRdViuX6C3aHiUaZhvo9VEeTjbzhZignoq",
+   {
+    "programId": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb"
+   },
+   {
+    "encoding": "jsonParsed",
+    "commitment": "confirmed"
+   }
+  ]
+ },
+ "response": {
+  "jsonrpc": "2.0",
+  "result": {
+   "context": {
+    "apiVersion": "4.4.2",
+    "slot": 476443432
+   },
+   "value": [
+    {
+     "account": {
+      "data": {
+       "parsed": {
+        "info": {
+         "extensions": [
+          {
+           "extension": "immutableOwner"
+          }
+         ],
+         "isNative": false,
+         "mint": "FwwcpQjZhXsPEmZB4uYkSctXw7Gb85PBUkE6msivwVTX",
+         "owner": "BxCvpLDUnFsRdViuX6C3aHiUaZhvo9VEeTjbzhZignoq",
+         "state": "initialized",
+         "tokenAmount": {
+          "amount": "1",
+          "decimals": 0,
+          "uiAmount": 1,
+          "uiAmountString": "1"
+         }
+        },
+        "type": "account"
+       },
+       "program": "spl-token-2022",
+       "space": 170
+      },
+      "executable": false,
+      "lamports": 1513840,
+      "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+      "rentEpoch": 18446744073709552000,
+      "space": 170
+     },
+     "pubkey": "ZmDp9H9TJ9cycY2WydEV8QVVM63myEJWfeRgNZVjrpZ"
+    },
+    {
+     "account": {
+      "data": {
+       "parsed": {
+        "info": {
+         "extensions": [
+          {
+           "extension": "immutableOwner"
+          }
+         ],
+         "isNative": false,
+         "mint": "55cdphxLPKiNmzXqYyLN26rB8uLaPZ6h9EbwG7iEcFgm",
+         "owner": "BxCvpLDUnFsRdViuX6C3aHiUaZhvo9VEeTjbzhZignoq",
+         "state": "initialized",
+         "tokenAmount": {
+          "amount": "1",
+          "decimals": 0,
+          "uiAmount": 1,
+          "uiAmountString": "1"
+         }
+        },
+        "type": "account"
+       },
+       "program": "spl-token-2022",
+       "space": 170
+      },
+      "executable": false,
+      "lamports": 1513840,
+      "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+      "rentEpoch": 18446744073709552000,
+      "space": 170
+     },
+     "pubkey": "pgyhrHp5yqqKEx4u6zB69amtfDm8kMxNc48qYzS2BC4"
+    },
+    {
+     "account": {
+      "data": {
+       "parsed": {
+        "info": {
+         "extensions": [
+          {
+           "extension": "immutableOwner"
+          }
+         ],
+         "isNative": false,
+         "mint": "6YUytKitWnjKc1r8pjx356t6D2uDWQs6bcJdsTFXvyrB",
+         "owner": "BxCvpLDUnFsRdViuX6C3aHiUaZhvo9VEeTjbzhZignoq",
+         "state": "initialized",
+         "tokenAmount": {
+          "amount": "1",
+          "decimals": 0,
+          "uiAmount": 1,
+          "uiAmountString": "1"
+         }
+        },
+        "type": "account"
+       },
+       "program": "spl-token-2022",
+       "space": 170
+      },
+      "executable": false,
+      "lamports": 1513840,
+      "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+      "rentEpoch": 18446744073709552000,
+      "space": 170
+     },
+     "pubkey": "2DffQ6EqeU9xo8kkmpdEAJRkJJR6ghzderHWGdEfZTXc"
+    },
+    {
+     "account": {
+      "data": {
+       "parsed": {
+        "info": {
+         "extensions": [
+          {
+           "extension": "immutableOwner"
+          },
+          {
+           "extension": "transferHookAccount",
+           "state": {
+            "transferring": false
+           }
+          }
+         ],
+         "isNative": false,
+         "mint": "CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH",
+         "owner": "BxCvpLDUnFsRdViuX6C3aHiUaZhvo9VEeTjbzhZignoq",
+         "state": "initialized",
+         "tokenAmount": {
+          "amount": "891276",
+          "decimals": 6,
+          "uiAmount": 0.891276,
+          "uiAmountString": "0.891276"
+         }
+        },
+        "type": "account"
+       },
+       "program": "spl-token-2022",
+       "space": 175
+      },
+      "executable": false,
+      "lamports": 1539240,
+      "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+      "rentEpoch": 18446744073709552000,
+      "space": 175
+     },
+     "pubkey": "2msn3UY82MMUubaoLScKFSets2zdCYwTQDAp5yp5LuJe"
+    },
+    {
+     "account": {
+      "data": {
+       "parsed": {
+        "info": {
+         "extensions": [
+          {
+           "extension": "immutableOwner"
+          },
+          {
+           "extension": "pausableAccount"
+          },
+          {
+           "extension": "transferHookAccount",
+           "state": {
+            "transferring": false
+           }
+          }
+         ],
+         "isNative": false,
+         "mint": "XssvmC28hqLgtT5kf8R8eAv3mejy4XftJ6MXB8QywTa",
+         "owner": "BxCvpLDUnFsRdViuX6C3aHiUaZhvo9VEeTjbzhZignoq",
+         "state": "initialized",
+         "tokenAmount": {
+          "amount": "30089441287",
+          "decimals": 8,
+          "uiAmount": 300.89441287,
+          "uiAmountString": "300.89441287"
+         }
+        },
+        "type": "account"
+       },
+       "program": "spl-token-2022",
+       "space": 179
+      },
+      "executable": false,
+      "lamports": 1559560,
+      "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+      "rentEpoch": 18446744073709552000,
+      "space": 179
+     },
+     "pubkey": "3dR41a6LSkGJcRMu8s1KieVarMoEzFKj4YocWg261T3c"
+    },
+    {
+     "account": {
+      "data": {
+       "parsed": {
+        "info": {
+         "extensions": [
+          {
+           "extension": "immutableOwner"
+          },
+          {
+           "extension": "pausableAccount"
+          },
+          {
+           "extension": "transferHookAccount",
+           "state": {
+            "transferring": false
+           }
+          }
+         ],
+         "isNative": false,
+         "mint": "XsvNBAYkrDRNhA7wPHQfX3ZUXZyZLdnCQDfHZ56bzpg",
+         "owner": "BxCvpLDUnFsRdViuX6C3aHiUaZhvo9VEeTjbzhZignoq",
+         "state": "initialized",
+         "tokenAmount": {
+          "amount": "0",
+          "decimals": 8,
+          "uiAmount": 0,
+          "uiAmountString": "0"
+         }
+        },
+        "type": "account"
+       },
+       "program": "spl-token-2022",
+       "space": 179
+      },
+      "executable": false,
+      "lamports": 1559560,
+      "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+      "rentEpoch": 18446744073709552000,
+      "space": 179
+     },
+     "pubkey": "5G95PFz9bRoHzKrP3AqkKWn48yX9FoiWyyuc8mjBHdpQ"
+    },
+    {
+     "account": {
+      "data": {
+       "parsed": {
+        "info": {
+         "extensions": [
+          {
+           "extension": "immutableOwner"
+          },
+          {
+           "extension": "pausableAccount"
+          },
+          {
+           "extension": "transferHookAccount",
+           "state": {
+            "transferring": false
+           }
+          }
+         ],
+         "isNative": false,
+         "mint": "XsueG8BtpquVJX9LVLLEGuViXUungE6WmK5YZ3p3bd1",
+         "owner": "BxCvpLDUnFsRdViuX6C3aHiUaZhvo9VEeTjbzhZignoq",
+         "state": "initialized",
+         "tokenAmount": {
+          "amount": "306185109",
+          "decimals": 8,
+          "uiAmount": 3.06185109,
+          "uiAmountString": "3.06185109"
+         }
+        },
+        "type": "account"
+       },
+       "program": "spl-token-2022",
+       "space": 179
+      },
+      "executable": false,
+      "lamports": 1559560,
+      "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+      "rentEpoch": 18446744073709552000,
+      "space": 179
+     },
+     "pubkey": "5deY2Vu2uCAnxmwgedvAy66VECxbZwfqVQK4QRKJmwn4"
+    },
+    {
+     "account": {
+      "data": {
+       "parsed": {
+        "info": {
+         "extensions": [
+          {
+           "extension": "immutableOwner"
+          }
+         ],
+         "isNative": false,
+         "mint": "2MBq3mrKSKf6NnG5x29rBK4B9f7CWR4N1EQJ18NsViRL",
+         "owner": "BxCvpLDUnFsRdViuX6C3aHiUaZhvo9VEeTjbzhZignoq",
+         "state": "initialized",
+         "tokenAmount": {
+          "amount": "2125723022",
+          "decimals": 6,
+          "uiAmount": 2125.723022,
+          "uiAmountString": "2125.723022"
+         }
+        },
+        "type": "account"
+       },
+       "program": "spl-token-2022",
+       "space": 170
+      },
+      "executable": false,
+      "lamports": 1513840,
+      "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+      "rentEpoch": 18446744073709552000,
+      "space": 170
+     },
+     "pubkey": "6bgZfizsqZmDj1ghoR7AmDY65aRd5fA338GcogXHVwos"
+    },
+    {
+     "account": {
+      "data": {
+       "parsed": {
+        "info": {
+         "extensions": [
+          {
+           "extension": "immutableOwner"
+          }
+         ],
+         "isNative": false,
+         "mint": "33jENUQnjoitkMFpvNJcSHyLAHFWJuHwT6E3E8CNpump",
+         "owner": "BxCvpLDUnFsRdViuX6C3aHiUaZhvo9VEeTjbzhZignoq",
+         "state": "initialized",
+         "tokenAmount": {
+          "amount": "1196974361",
+          "decimals": 6,
+          "uiAmount": 1196.974361,
+          "uiAmountString": "1196.974361"
+         }
+        },
+        "type": "account"
+       },
+       "program": "spl-token-2022",
+       "space": 170
+      },
+      "executable": false,
+      "lamports": 1513840,
+      "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+      "rentEpoch": 18446744073709552000,
+      "space": 170
+     },
+     "pubkey": "6hQxcSz4WdUZBkUUDRPXLzdK3XxJtpZYpmMfrDw9oGHD"
+    },
+    {
+     "account": {
+      "data": {
+       "parsed": {
+        "info": {
+         "extensions": [
+          {
+           "extension": "immutableOwner"
+          },
+          {
+           "extension": "pausableAccount"
+          },
+          {
+           "extension": "transferHookAccount",
+           "state": {
+            "transferring": false
+           }
+          }
+         ],
+         "isNative": false,
+         "mint": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+         "owner": "BxCvpLDUnFsRdViuX6C3aHiUaZhvo9VEeTjbzhZignoq",
+         "state": "initialized",
+         "tokenAmount": {
+          "amount": "300006436",
+          "decimals": 6,
+          "uiAmount": 300.006436,
+          "uiAmountString": "300.006436"
+         }
+        },
+        "type": "account"
+       },
+       "program": "spl-token-2022",
+       "space": 179
+      },
+      "executable": false,
+      "lamports": 1559560,
+      "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+      "rentEpoch": 18446744073709552000,
+      "space": 179
+     },
+     "pubkey": "6v2epFdWFUeD7tCL8jN7z6W7aZ9M2PsM6o9hGMFbthvi"
+    },
+    {
+     "account": {
+      "data": {
+       "parsed": {
+        "info": {
+         "extensions": [
+          {
+           "extension": "immutableOwner"
+          },
+          {
+           "extension": "pausableAccount"
+          },
+          {
+           "extension": "transferHookAccount",
+           "state": {
+            "transferring": false
+           }
+          }
+         ],
+         "isNative": false,
+         "mint": "Xs7ZdzSHLU9ftNJsii5fCeJhoRWSC32SQGzGQtePxNu",
+         "owner": "BxCvpLDUnFsRdViuX6C3aHiUaZhvo9VEeTjbzhZignoq",
+         "state": "initialized",
+         "tokenAmount": {
+          "amount": "59443172",
+          "decimals": 8,
+          "uiAmount": 0.59443172,
+          "uiAmountString": "0.59443172"
+         }
+        },
+        "type": "account"
+       },
+       "program": "spl-token-2022",
+       "space": 179
+      },
+      "executable": false,
+      "lamports": 1559560,
+      "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+      "rentEpoch": 18446744073709552000,
+      "space": 179
+     },
+     "pubkey": "78Es23TJghXwvw9gDy5NSUUoT24wxprgC7wsCbCNGGSX"
+    },
+    {
+     "account": {
+      "data": {
+       "parsed": {
+        "info": {
+         "extensions": [
+          {
+           "extension": "immutableOwner"
+          },
+          {
+           "extension": "nonTransferableAccount"
+          }
+         ],
+         "isNative": false,
+         "mint": "2DMMamkkxQ6zDMBtkFp8KH7FoWzBMBA1CGTYwom4QH6Z",
+         "owner": "BxCvpLDUnFsRdViuX6C3aHiUaZhvo9VEeTjbzhZignoq",
+         "state": "initialized",
+         "tokenAmount": {
+          "amount": "1",
+          "decimals": 0,
+          "uiAmount": 1,
+          "uiAmountString": "1"
+         }
+        },
+        "type": "account"
+       },
+       "program": "spl-token-2022",
+       "space": 174
+      },
+      "executable": false,
+      "lamports": 1534160,
+      "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+      "rentEpoch": 18446744073709552000,
+      "space": 174
+     },
+     "pubkey": "7nubMUtWxcSrzLtqfozvrz59cuyF7PbUL2yLTYr5X3Rs"
+    },
+    {
+     "account": {
+      "data": {
+       "parsed": {
+        "info": {
+         "extensions": [
+          {
+           "extension": "immutableOwner"
+          },
+          {
+           "extension": "pausableAccount"
+          },
+          {
+           "extension": "transferHookAccount",
+           "state": {
+            "transferring": false
+           }
+          }
+         ],
+         "isNative": false,
+         "mint": "SKHYhSjuRWHgikq8eRKbtBbpABgJSkd7ytQV14i9EQ3",
+         "owner": "BxCvpLDUnFsRdViuX6C3aHiUaZhvo9VEeTjbzhZignoq",
+         "state": "initialized",
+         "tokenAmount": {
+          "amount": "0",
+          "decimals": 6,
+          "uiAmount": 0,
+          "uiAmountString": "0"
+         }
+        },
+        "type": "account"
+       },
+       "program": "spl-token-2022",
+       "space": 179
+      },
+      "executable": false,
+      "lamports": 1559560,
+      "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+      "rentEpoch": 18446744073709552000,
+      "space": 179
+     },
+     "pubkey": "ETuwyZGbq1beVMeDvRxrF42YFzxo86WZg1uYoPAGq1q2"
+    },
+    {
+     "account": {
+      "data": {
+       "parsed": {
+        "info": {
+         "extensions": [
+          {
+           "extension": "immutableOwner"
+          }
+         ],
+         "isNative": false,
+         "mint": "MukLDtJ8Cx9DxLbeyLRSWPSposTMWuwHANbuaudpump",
+         "owner": "BxCvpLDUnFsRdViuX6C3aHiUaZhvo9VEeTjbzhZignoq",
+         "state": "initialized",
+         "tokenAmount": {
+          "amount": "0",
+          "decimals": 6,
+          "uiAmount": 0,
+          "uiAmountString": "0"
+         }
+        },
+        "type": "account"
+       },
+       "program": "spl-token-2022",
+       "space": 170
+      },
+      "executable": false,
+      "lamports": 1513840,
+      "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+      "rentEpoch": 18446744073709552000,
+      "space": 170
+     },
+     "pubkey": "GPrwrW923auqigSwincTsSgCLL6nQs2td2bi4GBPJg9M"
+    }
+   ]
+  }
+ }
+}

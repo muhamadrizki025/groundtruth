@@ -1,0 +1,261 @@
+{
+ "_recorded": true,
+ "_recorded_at": "2026-12-02T04:58:32.824Z",
+ "request": {
+  "endpoint": "GET /onchain/networks/{network}/tokens/{token_address}/pools",
+  "path": "/onchain/networks/solana/tokens/BZ3tMRgBkNaTCD52qLLAd8WFtMUnm7eR3vn5PXJWpump/pools",
+  "params": {
+   "include": "base_token,quote_token,dex",
+   "include_gt_community_data": true,
+   "page": 1
+  }
+ },
+ "response": {
+  "data": [
+   {
+    "id": "solana_6TZvhhxkfossurREsGVPqQVKD5NKoss2qY2oV5A8awHj",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.000146866695",
+     "base_token_price_native_currency": "0.00000196789012547037",
+     "quote_token_price_usd": "72.780705323874096614377472233153976630250464464",
+     "quote_token_price_native_currency": "1.0",
+     "base_token_price_quote_token": "0.000001967890125",
+     "quote_token_price_base_token": "508158.452068546",
+     "address": "6TZvhhxkfossurREsGVPqQVKD5NKoss2qY2oV5A8awHj",
+     "name": "POINTLESS / SOL",
+     "pool_created_at": "2026-12-02T04:01:06Z",
+     "token_price_usd": "0.000146866695",
+     "fdv_usd": null,
+     "market_cap_usd": null,
+     "price_change_percentage": {
+      "m5": "16.53",
+      "m15": "71.971",
+      "m30": "-5.855",
+      "h1": "-52.79",
+      "h6": "-52.79",
+      "h24": "-52.79"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 610,
+       "sells": 115,
+       "buyers": 221,
+       "sellers": 27,
+       "unique_traders": 230
+      },
+      "m15": {
+       "buys": 3384,
+       "sells": 417,
+       "buyers": 1202,
+       "sellers": 71,
+       "unique_traders": 1222
+      },
+      "m30": {
+       "buys": 7513,
+       "sells": 880,
+       "buyers": 2699,
+       "sellers": 143,
+       "unique_traders": 2728
+      },
+      "h1": {
+       "buys": 14240,
+       "sells": 2346,
+       "buyers": 5436,
+       "sellers": 1011,
+       "unique_traders": 5440
+      },
+      "h6": {
+       "buys": 14240,
+       "sells": 2346,
+       "buyers": 5436,
+       "sellers": 1011,
+       "unique_traders": 5440
+      },
+      "h24": {
+       "buys": 14240,
+       "sells": 2346,
+       "buyers": 5436,
+       "sellers": 1011,
+       "unique_traders": 5440
+      }
+     },
+     "volume_usd": {
+      "m5": "3439.9080240372",
+      "m15": "23351.8263570547",
+      "m30": "74966.5086150992",
+      "h1": "783620.469288565",
+      "h6": "783620.469288565",
+      "h24": "783620.469288565"
+     },
+     "reserve_in_usd": "26828.3587",
+     "sentiment_vote_positive_percentage": 0,
+     "sentiment_vote_negative_percentage": 0,
+     "community_sus_report": 0
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "solana_BZ3tMRgBkNaTCD52qLLAd8WFtMUnm7eR3vn5PXJWpump",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "solana_So11111111111111111111111111111111111111112",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "pumpswap",
+       "type": "dex"
+      }
+     }
+    }
+   },
+   {
+    "id": "solana_CFHiDSrr7nfHanWsXdxe8RXTDK7u6VWMvWwvX4RX4FoR",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.000007774909495",
+     "base_token_price_native_currency": null,
+     "quote_token_price_usd": "72.5399055853110046136182471935741052356002856",
+     "quote_token_price_native_currency": null,
+     "base_token_price_quote_token": null,
+     "quote_token_price_base_token": null,
+     "address": "CFHiDSrr7nfHanWsXdxe8RXTDK7u6VWMvWwvX4RX4FoR",
+     "name": "POINTLESS / SOL",
+     "pool_created_at": "2026-12-02T04:01:06Z",
+     "token_price_usd": "0.000007774909495",
+     "fdv_usd": null,
+     "market_cap_usd": null,
+     "price_change_percentage": {
+      "m5": "0",
+      "m15": "0",
+      "m30": "0",
+      "h1": "0",
+      "h6": "0",
+      "h24": "0"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m15": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m30": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h1": {
+       "buys": 1,
+       "sells": 0,
+       "buyers": 1,
+       "sellers": 0,
+       "unique_traders": 1
+      },
+      "h6": {
+       "buys": 1,
+       "sells": 0,
+       "buyers": 1,
+       "sellers": 0,
+       "unique_traders": 1
+      },
+      "h24": {
+       "buys": 1,
+       "sells": 0,
+       "buyers": 1,
+       "sellers": 0,
+       "unique_traders": 1
+      }
+     },
+     "volume_usd": {
+      "m5": "0.0",
+      "m15": "0.0",
+      "m30": "0.0",
+      "h1": "6166.2807202402",
+      "h6": "6166.2807202402",
+      "h24": "6166.2807202402"
+     },
+     "reserve_in_usd": "0.0",
+     "sentiment_vote_positive_percentage": 0,
+     "sentiment_vote_negative_percentage": 0,
+     "community_sus_report": 0
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "solana_BZ3tMRgBkNaTCD52qLLAd8WFtMUnm7eR3vn5PXJWpump",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "solana_So11111111111111111111111111111111111111112",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "pump-fun",
+       "type": "dex"
+      }
+     }
+    }
+   }
+  ],
+  "included": [
+   {
+    "id": "solana_BZ3tMRgBkNaTCD52qLLAd8WFtMUnm7eR3vn5PXJWpump",
+    "type": "token",
+    "attributes": {
+     "address": "BZ3tMRgBkNaTCD52qLLAd8WFtMUnm7eR3vn5PXJWpump",
+     "name": "POINTLESS COIN",
+     "symbol": "POINTLESS",
+     "decimals": 6,
+     "image_url": "https://assets.geckoterminal.com/5sydpj0szhw917mv5zr4mdq6qe2i",
+     "coingecko_coin_id": null
+    }
+   },
+   {
+    "id": "solana_So11111111111111111111111111111111111111112",
+    "type": "token",
+    "attributes": {
+     "address": "So11111111111111111111111111111111111111112",
+     "name": "Wrapped SOL",
+     "symbol": "SOL",
+     "decimals": 9,
+     "image_url": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
+     "coingecko_coin_id": "wrapped-solana"
+    }
+   },
+   {
+    "id": "pumpswap",
+    "type": "dex",
+    "attributes": {
+     "name": "PumpSwap"
+    }
+   },
+   {
+    "id": "pump-fun",
+    "type": "dex",
+    "attributes": {
+     "name": "Pump.fun"
+    }
+   }
+  ]
+ }
+}

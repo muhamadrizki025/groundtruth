@@ -1,0 +1,99 @@
+{
+ "_synthetic": true,
+ "_note": "SYNTHETIC: hand-built from documented response shapes; values are invented for the offline demo.",
+ "response": {
+  "data": [
+   {
+    "id": "solana_SYNDEMoPooLCaLm111111111111111111111111111",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.0213",
+     "quote_token_price_usd": "140.0",
+     "address": "SYNDEMoPooLCaLm111111111111111111111111111",
+     "name": "SYNCALM / SOL",
+     "pool_created_at": "2026-10-22T04:26:30Z",
+     "fdv_usd": "21300000",
+     "market_cap_usd": null,
+     "price_change_percentage": {
+      "m5": "0.4",
+      "m15": "-1.2",
+      "m30": "-2.0",
+      "h1": "0.8",
+      "h6": "2.4",
+      "h24": "5.1"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 2,
+       "sells": 3,
+       "buyers": 2,
+       "sellers": 3
+      },
+      "m15": {
+       "buys": 6,
+       "sells": 9,
+       "buyers": 5,
+       "sellers": 8
+      },
+      "m30": {
+       "buys": 12,
+       "sells": 20,
+       "buyers": 10,
+       "sellers": 15
+      },
+      "h1": {
+       "buys": 64,
+       "sells": 58,
+       "buyers": 61,
+       "sellers": 54
+      },
+      "h6": {
+       "buys": 710,
+       "sells": 651,
+       "buyers": 40,
+       "sellers": 60
+      },
+      "h24": {
+       "buys": 1420,
+       "sells": 1302,
+       "buyers": 852,
+       "sellers": 651
+      }
+     },
+     "volume_usd": {
+      "m5": "120.5",
+      "m15": "640.2",
+      "m30": "1400.9",
+      "h1": "30750",
+      "h6": "205000",
+      "h24": "615000"
+     },
+     "reserve_in_usd": "420000",
+     "sentiment_vote_positive_percentage": 0,
+     "sentiment_vote_negative_percentage": 0,
+     "community_sus_report": 0
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "solana_SYNDEMoCaLmMint1111111111111111111111111pump",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "solana_So11111111111111111111111111111111111111112",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "pumpswap",
+       "type": "dex"
+      }
+     }
+    }
+   }
+  ]
+ }
+}

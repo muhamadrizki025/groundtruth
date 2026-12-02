@@ -1,0 +1,85 @@
+{
+ "_recorded": true,
+ "_recorded_at": "2026-12-02T04:25:44.649Z",
+ "request": {
+  "endpoint": "GET /onchain/networks/{network}/pools/{pool_address}/ohlcv/{timeframe}",
+  "path": "/onchain/networks/solana/pools/HbF4gZka29r4tdUf7eJ17i3HfcfrzfK4rfTNGGtN8y4j/ohlcv/hour",
+  "params": {
+   "aggregate": 1,
+   "limit": 72,
+   "currency": "usd"
+  }
+ },
+ "response": {
+  "data": {
+   "id": "0495ab34-9fb6-46cf-a13a-323b606f0eb9",
+   "type": "ohlcv_request_response",
+   "attributes": {
+    "ohlcv_list": [
+     [
+      1796184000,
+      0.00014343969383684289,
+      0.0001500761889532131,
+      0.00008620471268643349,
+      0.00009609857827720969,
+      28587.21276245895
+     ],
+     [
+      1796180400,
+      0.00032515833787273617,
+      0.0003375938599835836,
+      0.0000900367148758465,
+      0.00014343969383684289,
+      231847.4548302943
+     ],
+     [
+      1796176800,
+      0.0002752070842009494,
+      0.00039145863944889354,
+      0.00024377421993929376,
+      0.00032515833787273617,
+      199210.70299383093
+     ],
+     [
+      1796173200,
+      0.0006782793728707248,
+      0.0007084734270370242,
+      0.0002552516162230668,
+      0.0002752070842009494,
+      516606.9666171551
+     ],
+     [
+      1796169600,
+      0.0007011797457267314,
+      0.0009467863403707587,
+      0.0004960059196039181,
+      0.0006782793728707248,
+      1192572.7926642802
+     ],
+     [
+      1796166000,
+      0.0000945395409020911,
+      0.0010823071508454726,
+      0.00009307641197773628,
+      0.0007011797457267314,
+      3548437.8939481038
+     ]
+    ]
+   }
+  },
+  "meta": {
+   "base": {
+    "name": "BuffettCoin",
+    "symbol": "BUFFETT",
+    "coingecko_coin_id": null,
+    "address": "GeGrjnLfeHs5snvTRrVZMcHjtKbceiZ5iLa2m8Uvpump"
+   },
+   "quote": {
+    "name": "Berkshire Hathaway xStock",
+    "symbol": "BRK.Bx",
+    "coingecko_coin_id": "berkshire-hathaway-xstock",
+    "address": "Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x"
+   }
+  }
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "_recorded": true,
+ "_recorded_at": "2026-12-02T04:26:16.961Z",
+ "request": {
+  "method": "getTokenLargestAccounts",
+  "params": [
+   "32L8oYtgdRULQFbrpGgXVga5VsVunmCDMdkBqGYvpump",
+   {
+    "commitment": "confirmed"
+   }
+  ]
+ },
+ "response": {
+  "jsonrpc": "2.0",
+  "result": {
+   "context": {
+    "apiVersion": "4.3.0",
+    "slot": 476433571
+   },
+   "value": [
+    {
+     "address": "6FFtvKK7MPUU2CckeH13twG94PTQhMJedrxirbWBeEex",
+     "amount": "1005511640574087",
+     "decimals": 6,
+     "uiAmount": 1005511640.574087,
+     "uiAmountString": "1005511640.574087"
+    },
+    {
+     "address": "Ad5Xejo4PtNf1f1CpAWi4xTaiju2W65JzsiBGDJ3cJfV",
+     "amount": "994454965070186",
+     "decimals": 6,
+     "uiAmount": 994454965.070186,
+     "uiAmountString": "994454965.070186"
+    },
+    {
+     "address": "37SC8oRPYf1m3ejp7e5nrfWwPVzhtbmQRZvMsNLN1Sdb",
+     "amount": "33394355727",
+     "decimals": 6,
+     "uiAmount": 33394.355727,
+     "uiAmountString": "33394.355727"
+    },
+    {
+     "address": "HBhA6DPWzzf3qh8LMQrBni5WMbcgLMZ8WLMV1mNgJV6B",
+     "amount": "0",
+     "decimals": 6,
+     "uiAmount": 0,
+     "uiAmountString": "0"
+    },
+    {
+     "address": "EPCYuNDxew6WaDUbyeD2rB25AVdSfHxJBvM9TVHVbBEp",
+     "amount": "0",
+     "decimals": 6,
+     "uiAmount": 0,
+     "uiAmountString": "0"
+    },
+    {
+     "address": "D9MATnsHLpB82vGXDBZzTDXCqqEytUhKbtXWwBwgEHQC",
+     "amount": "0",
+     "decimals": 6,
+     "uiAmount": 0,
+     "uiAmountString": "0"
+    },
+    {
+     "address": "75hwXEtfw3cDF37cBDD11QdeQj6e2TyC8T9uuktxBTwP",
+     "amount": "0",
+     "decimals": 6,
+     "uiAmount": 0,
+     "uiAmountString": "0"
+    },
+    {
+     "address": "44MU3omYBpkRVsrh1fFX1qJ7T2uPKhQgQeSpxp2mmhNt",
+     "amount": "0",
+     "decimals": 6,
+     "uiAmount": 0,
+     "uiAmountString": "0"
+    },
+    {
+     "address": "GerUQQDuzz3MhfyyDUSzP12Gh6h6XhU7XSrTsNQFtKG",
+     "amount": "0",
+     "decimals": 6,
+     "uiAmount": 0,
+     "uiAmountString": "0"
+    }
+   ]
+  }
+ }
+}

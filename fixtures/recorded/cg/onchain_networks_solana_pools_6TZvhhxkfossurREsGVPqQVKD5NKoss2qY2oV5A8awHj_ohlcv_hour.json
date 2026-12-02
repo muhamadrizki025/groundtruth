@@ -1,0 +1,45 @@
+{
+ "_recorded": true,
+ "_recorded_at": "2026-12-02T04:58:33.080Z",
+ "request": {
+  "endpoint": "GET /onchain/networks/{network}/pools/{pool_address}/ohlcv/{timeframe}",
+  "path": "/onchain/networks/solana/pools/6TZvhhxkfossurREsGVPqQVKD5NKoss2qY2oV5A8awHj/ohlcv/hour",
+  "params": {
+   "aggregate": 1,
+   "limit": 72,
+   "currency": "usd"
+  }
+ },
+ "response": {
+  "data": {
+   "id": "fc7480c9-c151-487c-9291-b573114d28a8",
+   "type": "ohlcv_request_response",
+   "attributes": {
+    "ohlcv_list": [
+     [
+      1796184000,
+      0.0003111165765022347,
+      0.0003692138503757627,
+      0.000057566243367920086,
+      0.0001470826473797466,
+      783680.9377159956
+     ]
+    ]
+   }
+  },
+  "meta": {
+   "base": {
+    "name": "POINTLESS COIN",
+    "symbol": "POINTLESS",
+    "coingecko_coin_id": null,
+    "address": "BZ3tMRgBkNaTCD52qLLAd8WFtMUnm7eR3vn5PXJWpump"
+   },
+   "quote": {
+    "name": "Wrapped SOL",
+    "symbol": "SOL",
+    "coingecko_coin_id": "wrapped-solana",
+    "address": "So11111111111111111111111111111111111111112"
+   }
+  }
+ }
+}

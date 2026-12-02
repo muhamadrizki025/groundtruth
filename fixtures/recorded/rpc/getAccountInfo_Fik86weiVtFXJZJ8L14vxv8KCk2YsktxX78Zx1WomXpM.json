@@ -1,0 +1,64 @@
+{
+ "_recorded": true,
+ "_recorded_at": "2026-12-02T04:26:17.004Z",
+ "request": {
+  "method": "getAccountInfo",
+  "params": [
+   "Fik86weiVtFXJZJ8L14vxv8KCk2YsktxX78Zx1WomXpM",
+   {
+    "encoding": "jsonParsed",
+    "commitment": "confirmed"
+   }
+  ]
+ },
+ "response": {
+  "jsonrpc": "2.0",
+  "result": {
+   "context": {
+    "apiVersion": "4.4.2",
+    "slot": 476433571
+   },
+   "value": {
+    "data": {
+     "parsed": {
+      "info": {
+       "decimals": 6,
+       "extensions": [
+        {
+         "extension": "metadataPointer",
+         "state": {
+          "authority": null,
+          "metadataAddress": "Fik86weiVtFXJZJ8L14vxv8KCk2YsktxX78Zx1WomXpM"
+         }
+        },
+        {
+         "extension": "tokenMetadata",
+         "state": {
+          "additionalMetadata": [],
+          "mint": "Fik86weiVtFXJZJ8L14vxv8KCk2YsktxX78Zx1WomXpM",
+          "name": "Warren Currency",
+          "symbol": "Warren",
+          "updateAuthority": null,
+          "uri": "https://ipfs.io/ipfs/bafkreibt7vul73gsxzzyktd7a2iy3zjiyewt3v4kg5awzth3delpr7x35e"
+         }
+        }
+       ],
+       "freezeAuthority": null,
+       "isInitialized": true,
+       "mintAuthority": null,
+       "supply": "1000000002000000"
+      },
+      "type": "mint"
+     },
+     "program": "spl-token-2022",
+     "space": 419
+    },
+    "executable": false,
+    "lamports": 3296160,
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "rentEpoch": 18446744073709552000,
+    "space": 419
+   }
+  }
+ }
+}

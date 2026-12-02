@@ -1,0 +1,69 @@
+{
+ "_recorded": true,
+ "_recorded_at": "2026-12-02T05:01:31.854Z",
+ "request": {
+  "endpoint": "GET /onchain/networks/{network}/tokens/{address}/info",
+  "path": "/onchain/networks/solana/tokens/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx/info",
+  "params": {}
+ },
+ "response": {
+  "data": {
+   "id": "solana_6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+   "type": "token",
+   "attributes": {
+    "address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+    "name": "STONK",
+    "symbol": "STONK",
+    "decimals": 9,
+    "image_url": "https://coin-images.coingecko.com/coins/images/102175239/large/tscmgapqpfx5j4hu8gbs3aj85s7a.?1785895603",
+    "image": {
+     "thumb": "https://coin-images.coingecko.com/coins/images/102175239/thumb/tscmgapqpfx5j4hu8gbs3aj85s7a.?1785895603",
+     "small": "https://coin-images.coingecko.com/coins/images/102175239/small/tscmgapqpfx5j4hu8gbs3aj85s7a.?1785895603",
+     "large": "https://coin-images.coingecko.com/coins/images/102175239/large/tscmgapqpfx5j4hu8gbs3aj85s7a.?1785895603"
+    },
+    "banner_image_url": null,
+    "coingecko_coin_id": "stonk-3",
+    "websites": [
+     "https://www.stonkfun.xyz"
+    ],
+    "discord_url": null,
+    "farcaster_url": null,
+    "zora_url": null,
+    "telegram_handle": "StonkFunXyz",
+    "twitter_handle": "LaunchOnSF",
+    "description": "",
+    "gt_score": 86.29644512436573,
+    "gt_score_details": {
+     "pool": 100,
+     "transaction": 100,
+     "creation": 0,
+     "info": 100,
+     "holders": 81.25
+    },
+    "gt_verified": true,
+    "categories": [
+     "Defi"
+    ],
+    "gt_category_ids": [
+     "defi"
+    ],
+    "holders": {
+     "count": 112231,
+     "distribution_percentage": {
+      "top_10": "21.773",
+      "11_20": "9.6841",
+      "21_40": "10.2575",
+      "rest": "58.2854"
+     },
+     "last_updated": "2026-12-02T04:59:48Z"
+    },
+    "mint_authority": "no",
+    "freeze_authority": "no",
+    "is_honeypot": "unknown",
+    "is_nsfw": false,
+    "developer_address": "jjse5z4k1Ks5xKw2hs3a6zXCcLpvHLcafVQ4Ar82zkD",
+    "developer_holding_percentage": "0.0"
+   }
+  }
+ }
+}

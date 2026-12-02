@@ -1,0 +1,64 @@
+{
+ "_recorded": true,
+ "_recorded_at": "2026-12-02T04:26:16.967Z",
+ "request": {
+  "method": "getAccountInfo",
+  "params": [
+   "32L8oYtgdRULQFbrpGgXVga5VsVunmCDMdkBqGYvpump",
+   {
+    "encoding": "jsonParsed",
+    "commitment": "confirmed"
+   }
+  ]
+ },
+ "response": {
+  "jsonrpc": "2.0",
+  "result": {
+   "context": {
+    "apiVersion": "4.4.2",
+    "slot": 476433571
+   },
+   "value": {
+    "data": {
+     "parsed": {
+      "info": {
+       "decimals": 6,
+       "extensions": [
+        {
+         "extension": "metadataPointer",
+         "state": {
+          "authority": null,
+          "metadataAddress": "32L8oYtgdRULQFbrpGgXVga5VsVunmCDMdkBqGYvpump"
+         }
+        },
+        {
+         "extension": "tokenMetadata",
+         "state": {
+          "additionalMetadata": [],
+          "mint": "32L8oYtgdRULQFbrpGgXVga5VsVunmCDMdkBqGYvpump",
+          "name": "NEEGYADOLF",
+          "symbol": "NEEGYADOLF",
+          "updateAuthority": null,
+          "uri": "https://ipfs.io/ipfs/bafkreiampz5jey6dssq5gcj3s3paudc7zf2tqlnhaoy4o4wrxz2h32repe"
+         }
+        }
+       ],
+       "freezeAuthority": null,
+       "isInitialized": true,
+       "mintAuthority": null,
+       "supply": "2000000000000000"
+      },
+      "type": "mint"
+     },
+     "program": "spl-token-2022",
+     "space": 418
+    },
+    "executable": false,
+    "lamports": 2773680,
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "rentEpoch": 18446744073709552000,
+    "space": 418
+   }
+  }
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "_recorded": true,
+ "_recorded_at": "2026-12-02T04:58:33.850Z",
+ "request": {
+  "method": "getTokenAccountsByOwner",
+  "params": [
+   "bLz3cvWMGW4p3cMwKwyNcsTsyFKxDeSSx9gs129sJW1",
+   {
+    "programId": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb"
+   },
+   {
+    "encoding": "jsonParsed",
+    "commitment": "confirmed"
+   }
+  ]
+ },
+ "response": {
+  "jsonrpc": "2.0",
+  "result": {
+   "context": {
+    "apiVersion": "4.4.2",
+    "slot": 476442603
+   },
+   "value": [
+    {
+     "account": {
+      "data": {
+       "parsed": {
+        "info": {
+         "closeAuthority": "ADqB9KnpPeDdDty4D1H9GQFkddDKuARcsgtc4k68isLe",
+         "isNative": false,
+         "mint": "BZZ2vhm1DrN3Et6X5jPBLCUqt1Z63F93iZeVaBrupump",
+         "owner": "bLz3cvWMGW4p3cMwKwyNcsTsyFKxDeSSx9gs129sJW1",
+         "state": "frozen",
+         "tokenAmount": {
+          "amount": "240000000",
+          "decimals": 6,
+          "uiAmount": 240,
+          "uiAmountString": "240"
+         }
+        },
+        "type": "account"
+       },
+       "program": "spl-token-2022",
+       "space": 165
+      },
+      "executable": false,
+      "lamports": 1488440,
+      "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+      "rentEpoch": 18446744073709552000,
+      "space": 165
+     },
+     "pubkey": "5WLy3FQhUBgd1ScWfB1j8nJCwEZNg8zcUkUjAo4ckJNS"
+    },
+    {
+     "account": {
+      "data": {
+       "parsed": {
+        "info": {
+         "extensions": [
+          {
+           "extension": "immutableOwner"
+          }
+         ],
+         "isNative": false,
+         "mint": "BZ3tMRgBkNaTCD52qLLAd8WFtMUnm7eR3vn5PXJWpump",
+         "owner": "bLz3cvWMGW4p3cMwKwyNcsTsyFKxDeSSx9gs129sJW1",
+         "state": "initialized",
+         "tokenAmount": {
+          "amount": "7777275321489",
+          "decimals": 6,
+          "uiAmount": 7777275.321489,
+          "uiAmountString": "7777275.321489"
+         }
+        },
+        "type": "account"
+       },
+       "program": "spl-token-2022",
+       "space": 170
+      },
+      "executable": false,
+      "lamports": 1513840,
+      "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+      "rentEpoch": 18446744073709552000,
+      "space": 170
+     },
+     "pubkey": "HMSnYBzgscQTXFX3qn6Ae3p93Dg8z9VmnGg79vNVbJEb"
+    }
+   ]
+  }
+ }
+}

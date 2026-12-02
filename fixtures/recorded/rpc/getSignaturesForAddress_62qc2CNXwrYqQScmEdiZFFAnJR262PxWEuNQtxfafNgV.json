@@ -1,0 +1,67 @@
+{
+ "_recorded": true,
+ "_recorded_at": "2026-12-02T05:01:33.485Z",
+ "request": {
+  "method": "getSignaturesForAddress",
+  "params": [
+   "62qc2CNXwrYqQScmEdiZFFAnJR262PxWEuNQtxfafNgV",
+   {
+    "limit": 3,
+    "commitment": "confirmed"
+   }
+  ]
+ },
+ "response": {
+  "jsonrpc": "2.0",
+  "result": [
+   {
+    "blockTime": 1796187690,
+    "confirmationStatus": "finalized",
+    "err": {
+     "InstructionError": [
+      6,
+      {
+       "Custom": 6013
+      }
+     ]
+    },
+    "memo": null,
+    "signature": "3gm5yBbGni7gCS4E8tamsDRd46cz6rz6gQ8X35Hma2dWUoVEa4Gw7pM28XKTeQqCkeE75hJxWQC3gP5bDNFvH95o",
+    "slot": 476443424,
+    "transactionIndex": 71
+   },
+   {
+    "blockTime": 1796187689,
+    "confirmationStatus": "finalized",
+    "err": {
+     "InstructionError": [
+      6,
+      {
+       "Custom": 6013
+      }
+     ]
+    },
+    "memo": null,
+    "signature": "4t25zCfvf8FkoEwbbaBu4nbJwrmRQvzY9yU3R4MaxSkneAUYYWM1BJeLfpir6dVL3S4ov9huK5Vdk5hxkEm8cPpX",
+    "slot": 476443419,
+    "transactionIndex": 18
+   },
+   {
+    "blockTime": 1796187688,
+    "confirmationStatus": "finalized",
+    "err": {
+     "InstructionError": [
+      6,
+      {
+       "Custom": 6013
+      }
+     ]
+    },
+    "memo": null,
+    "signature": "36uHXbu8jN6HAtoJ5aDSZ7SgEcKvbKk35WJ9eV6AHrxaJgwyv2KxAKWuEJbRey8tiWyocyw6PtPQ37JWt6TTB6mk",
+    "slot": 476443414,
+    "transactionIndex": 458
+   }
+  ]
+ }
+}

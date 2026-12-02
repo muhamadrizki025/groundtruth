@@ -1,0 +1,1028 @@
+{
+ "_synthetic": true,
+ "_note": "SYNTHETIC: hand-built from documented response shapes; values are invented for the offline demo.",
+ "response": {
+  "data": [
+   {
+    "id": "solana_synthetic_0",
+    "type": "trade",
+    "attributes": {
+     "block_number": 300000000,
+     "tx_hash": "SYNDEMoTx1101111111111111111111111111111111111111111111111111111111111111111111111",
+     "tx_from_address": "SYNDEMoClmWa1111111111111111111111111111111",
+     "from_token_amount": "1",
+     "to_token_amount": "1",
+     "price_from_in_usd": "1",
+     "price_to_in_usd": "1",
+     "block_timestamp": "2026-12-02T04:26:30Z",
+     "kind": "sell",
+     "volume_in_usd": "120",
+     "is_anomalous": false
+    }
+   },
+   {
+    "id": "solana_synthetic_1",
+    "type": "trade",
+    "attributes": {
+     "block_number": 299999999,
+     "tx_hash": "SYNDEMoTx1111111111111111111111111111111111111111111111111111111111111111111111111",
+     "tx_from_address": "SYNDEMoClmWb1111111111111111111111111111111",
+     "from_token_amount": "1",
+     "to_token_amount": "1",
+     "price_from_in_usd": "1",
+     "price_to_in_usd": "1",
+     "block_timestamp": "2026-12-02T04:23:30Z",
+     "kind": "buy",
+     "volume_in_usd": "155",
+     "is_anomalous": false
+    }
+   },
+   {
+    "id": "solana_synthetic_2",
+    "type": "trade",
+    "attributes": {
+     "block_number": 299999998,
+     "tx_hash": "SYNDEMoTx1121111111111111111111111111111111111111111111111111111111111111111111111",
+     "tx_from_address": "SYNDEMoClmWc1111111111111111111111111111111",
+     "from_token_amount": "1",
+     "to_token_amount": "1",
+     "price_from_in_usd": "1",
+     "price_to_in_usd": "1",
+     "block_timestamp": "2026-12-02T04:20:30Z",
+     "kind": "sell",
+     "volume_in_usd": "190",
+     "is_anomalous": false
+    }
+   },
+   {
+    "id": "solana_synthetic_3",
+    "type": "trade",
+    "attributes": {
+     "block_number": 299999997,
+     "tx_hash": "SYNDEMoTx1131111111111111111111111111111111111111111111111111111111111111111111111",
+     "tx_from_address": "SYNDEMoClmWd1111111111111111111111111111111",
+     "from_token_amount": "1",
+     "to_token_amount": "1",
+     "price_from_in_usd": "1",
+     "price_to_in_usd": "1",
+     "block_timestamp": "2026-12-02T04:17:30Z",
+     "kind": "buy",
+     "volume_in_usd": "225",
+     "is_anomalous": false
+    }
+   },
+   {
+    "id": "solana_synthetic_4",
+    "type": "trade",
+    "attributes": {
+     "block_number": 299999996,
+     "tx_hash": "SYNDEMoTx1141111111111111111111111111111111111111111111111111111111111111111111111",
+     "tx_from_address": "SYNDEMoClmWe1111111111111111111111111111111",
+     "from_token_amount": "1",
+     "to_token_amount": "1",
+     "price_from_in_usd": "1",
+     "price_to_in_usd": "1",
+     "block_timestamp": "2026-12-02T04:14:30Z",
+     "kind": "sell",
+     "volume_in_usd": "260",
+     "is_anomalous": false
+    }
+   },
+   {
+    "id": "solana_synthetic_5",
+    "type": "trade",
+    "attributes": {
+     "block_number": 299999995,
+     "tx_hash": "SYNDEMoTx1151111111111111111111111111111111111111111111111111111111111111111111111",
+     "tx_from_address": "SYNDEMoClmWf1111111111111111111111111111111",
+     "from_token_amount": "1",
+     "to_token_amount": "1",
+     "price_from_in_usd": "1",
+     "price_to_in_usd": "1",
+     "block_timestamp": "2026-12-02T04:11:30Z",
+     "kind": "buy",
+     "volume_in_usd": "295",
+     "is_anomalous": false
+    }
+   },
+   {
+    "id": "solana_synthetic_6",
+    "type": "trade",
+    "attributes": {
+     "block_number": 299999994,
+     "tx_hash": "SYNDEMoTx1161111111111111111111111111111111111111111111111111111111111111111111111",
+     "tx_from_address": "SYNDEMoClmWg1111111111111111111111111111111",
+     "from_token_amount": "1",
+     "to_token_amount": "1",
+     "price_from_in_usd": "1",
+     "price_to_in_usd": "1",
+     "block_timestamp": "2026-12-02T04:08:30Z",
+     "kind": "sell",
+     "volume_in_usd": "330",
+     "is_anomalous": false
+    }
+   },
+   {
+    "id": "solana_synthetic_7",
+    "type": "trade",
+    "attributes": {
+     "block_number": 299999993,
+     "tx_hash": "SYNDEMoTx1171111111111111111111111111111111111111111111111111111111111111111111111",
+     "tx_from_address": "SYNDEMoClmWh1111111111111111111111111111111",
+     "from_token_amount": "1",
+     "to_token_amount": "1",
+     "price_from_in_usd": "1",
+     "price_to_in_usd": "1",
+     "block_timestamp": "2026-12-02T04:05:30Z",
+     "kind": "buy",
+     "volume_in_usd": "120",
+     "is_anomalous": false
+    }
+   },
+   {
+    "id": "solana_synthetic_8",
+    "type": "trade",
+    "attributes": {
+     "block_number": 299999992,
+     "tx_hash": "SYNDEMoTx1181111111111111111111111111111111111111111111111111111111111111111111111",
+     "tx_from_address": "SYNDEMoClmWi1111111111111111111111111111111",
+     "from_token_amount": "1",
+     "to_token_amount": "1",
+     "price_from_in_usd": "1",
+     "price_to_in_usd": "1",
+     "block_timestamp": "2026-12-02T04:02:30Z",
+     "kind": "sell",
+     "volume_in_usd": "155",
+     "is_anomalous": false
+    }
+   },
+   {
+    "id": "solana_synthetic_9",
+    "type": "trade",
+    "attributes": {
+     "block_number": 299999991,
+     "tx_hash": "SYNDEMoTx1191111111111111111111111111111111111111111111111111111111111111111111111",
+     "tx_from_address": "SYNDEMoClmWj1111111111111111111111111111111",
+     "from_token_amount": "1",
+     "to_token_amount": "1",
+     "price_from_in_usd": "1",
+     "price_to_in_usd": "1",
+     "block_timestamp": "2026-12-02T03:59:30Z",
+     "kind": "buy",
+     "volume_in_usd": "190",
+     "is_anomalous": false
+    }
+   },
+   {
+    "id": "solana_synthetic_10",
+    "type": "trade",
+    "attributes": {
+     "block_number": 299999990,
+     "tx_hash": "SYNDEMoTx1101111111111111111111111111111111111111111111111111111111111111111111111",
+     "tx_from_address": "SYNDEMoClmWa1111111111111111111111111111111",
+     "from_token_amount": "1",
+     "to_token_amount": "1",
+     "price_from_in_usd": "1",
+     "price_to_in_usd": "1",
+     "block_timestamp": "2026-12-02T03:56:30Z",
+     "kind": "sell",
+     "volume_in_usd": "225",
+     "is_anomalous": false
+    }
+   },
+   {
+    "id": "solana_synthetic_11",
+    "type": "trade",
+    "attributes": {
+     "block_number": 299999989,
+     "tx_hash": "SYNDEMoTx1111111111111111111111111111111111111111111111111111111111111111111111111",
+     "tx_from_address": "SYNDEMoClmWb1111111111111111111111111111111",
+     "from_token_amount": "1",
+     "to_token_amount": "1",
+     "price_from_in_usd": "1",
+     "price_to_in_usd": "1",
+     "block_timestamp": "2026-12-02T03:53:30Z",
+     "kind": "buy",
+     "volume_in_usd": "260",
+     "is_anomalous": false
+    }
+   },
+   {
+    "id": "solana_synthetic_12",
+    "type": "trade",
+    "attributes": {
+     "block_number": 299999988,
+     "tx_hash": "SYNDEMoTx1121111111111111111111111111111111111111111111111111111111111111111111111",
+     "tx_from_address": "SYNDEMoClmWc1111111111111111111111111111111",
+     "from_token_amount": "1",
+     "to_token_amount": "1",
+     "price_from_in_usd": "1",
+     "price_to_in_usd": "1",
+     "block_timestamp": "2026-12-02T03:50:30Z",
+     "kind": "sell",
+     "volume_in_usd": "295",
+     "is_anomalous": false
+    }
+   },
+   {
+    "id": "solana_synthetic_13",
+    "type": "trade",
+    "attributes": {
+     "block_number": 299999987,
+     "tx_hash": "SYNDEMoTx1131111111111111111111111111111111111111111111111111111111111111111111111",
+     "tx_from_address": "SYNDEMoClmWd1111111111111111111111111111111",
+     "from_token_amount": "1",
+     "to_token_amount": "1",
+     "price_from_in_usd": "1",
+     "price_to_in_usd": "1",
+     "block_timestamp": "2026-12-02T03:47:30Z",
+     "kind": "buy",
+     "volume_in_usd": "330",
+     "is_anomalous": false
+    }
+   },
+   {
+    "id": "solana_synthetic_14",
+    "type": "trade",
+    "attributes": {
+     "block_number": 299999986,
+     "tx_hash": "SYNDEMoTx1141111111111111111111111111111111111111111111111111111111111111111111111",
+     "tx_from_address": "SYNDEMoClmWe1111111111111111111111111111111",
+     "from_token_amount": "1",
+     "to_token_amount": "1",
+     "price_from_in_usd": "1",
+     "price_to_in_usd": "1",
+     "block_timestamp": "2026-12-02T03:44:30Z",
+     "kind": "sell",
+     "volume_in_usd": "120",
+     "is_anomalous": false
+    }
+   },
+   {
+    "id": "solana_synthetic_15",
+    "type": "trade",
+    "attributes": {
+     "block_number": 299999985,
+     "tx_hash": "SYNDEMoTx1151111111111111111111111111111111111111111111111111111111111111111111111",
+     "tx_from_address": "SYNDEMoClmWf1111111111111111111111111111111",
+     "from_token_amount": "1",
+     "to_token_amount": "1",
+     "price_from_in_usd": "1",
+     "price_to_in_usd": "1",
+     "block_timestamp": "2026-12-02T03:41:30Z",
+     "kind": "buy",
+     "volume_in_usd": "155",
+     "is_anomalous": false
+    }
+   },
+   {
+    "id": "solana_synthetic_16",
+    "type": "trade",
+    "attributes": {
+     "block_number": 299999984,
+     "tx_hash": "SYNDEMoTx1161111111111111111111111111111111111111111111111111111111111111111111111",
+     "tx_from_address": "SYNDEMoClmWg1111111111111111111111111111111",
+     "from_token_amount": "1",
+     "to_token_amount": "1",
+     "price_from_in_usd": "1",
+     "price_to_in_usd": "1",
+     "block_timestamp": "2026-12-02T03:38:30Z",
+     "kind": "sell",
+     "volume_in_usd": "190",
+     "is_anomalous": false
+    }
+   },
+   {
+    "id": "solana_synthetic_17",
+    "type": "trade",
+    "attributes": {
+     "block_number": 299999983,
+     "tx_hash": "SYNDEMoTx1171111111111111111111111111111111111111111111111111111111111111111111111",
+     "tx_from_address": "SYNDEMoClmWh1111111111111111111111111111111",
+     "from_token_amount": "1",
+     "to_token_amount": "1",
+     "price_from_in_usd": "1",
+     "price_to_in_usd": "1",
+     "block_timestamp": "2026-12-02T03:35:30Z",
+     "kind": "buy",
+     "volume_in_usd": "225",
+     "is_anomalous": false
+    }
+   },
+   {
+    "id": "solana_synthetic_18",
+    "type": "trade",
+    "attributes": {
+     "block_number": 299999982,
+     "tx_hash": "SYNDEMoTx1181111111111111111111111111111111111111111111111111111111111111111111111",
+     "tx_from_address": "SYNDEMoClmWi1111111111111111111111111111111",
+     "from_token_amount": "1",
+     "to_token_amount": "1",
+     "price_from_in_usd": "1",
+     "price_to_in_usd": "1",
+     "block_timestamp": "2026-12-02T03:32:30Z",
+     "kind": "sell",
+     "volume_in_usd": "260",
+     "is_anomalous": false
+    }
+   },
+   {
+    "id": "solana_synthetic_19",
+    "type": "trade",
+    "attributes": {
+     "block_number": 299999981,
+     "tx_hash": "SYNDEMoTx1191111111111111111111111111111111111111111111111111111111111111111111111",
+     "tx_from_address": "SYNDEMoClmWj1111111111111111111111111111111",
+     "from_token_amount": "1",
+     "to_token_amount": "1",
+     "price_from_in_usd": "1",
+     "price_to_in_usd": "1",
+     "block_timestamp": "2026-12-02T03:29:30Z",
+     "kind": "buy",
+     "volume_in_usd": "295",
+     "is_anomalous": false
+    }
+   },
+   {
+    "id": "solana_synthetic_20",
+    "type": "trade",
+    "attributes": {
+     "block_number": 299999980,
+     "tx_hash": "SYNDEMoTx1201111111111111111111111111111111111111111111111111111111111111111111111",
+     "tx_from_address": "SYNDEMoClmWa1111111111111111111111111111111",
+     "from_token_amount": "1",
+     "to_token_amount": "1",
+     "price_from_in_usd": "1",
+     "price_to_in_usd": "1",
+     "block_timestamp": "2026-12-02T03:26:30Z",
+     "kind": "sell",
+     "volume_in_usd": "330",
+     "is_anomalous": false
+    }
+   },
+   {
+    "id": "solana_synthetic_21",
+    "type": "trade",
+    "attributes": {
+     "block_number": 299999979,
+     "tx_hash": "SYNDEMoTx1211111111111111111111111111111111111111111111111111111111111111111111111",
+     "tx_from_address": "SYNDEMoClmWb1111111111111111111111111111111",
+     "from_token_amount": "1",
+     "to_token_amount": "1",
+     "price_from_in_usd": "1",
+     "price_to_in_usd": "1",
+     "block_timestamp": "2026-12-02T03:23:30Z",
+     "kind": "buy",
+     "volume_in_usd": "120",
+     "is_anomalous": false
+    }
+   },
+   {
+    "id": "solana_synthetic_22",
+    "type": "trade",
+    "attributes": {
+     "block_number": 299999978,
+     "tx_hash": "SYNDEMoTx1221111111111111111111111111111111111111111111111111111111111111111111111",
+     "tx_from_address": "SYNDEMoClmWc1111111111111111111111111111111",
+     "from_token_amount": "1",
+     "to_token_amount": "1",
+     "price_from_in_usd": "1",
+     "price_to_in_usd": "1",
+     "block_timestamp": "2026-12-02T03:20:30Z",
+     "kind": "sell",
+     "volume_in_usd": "155",
+     "is_anomalous": false
+    }
+   },
+   {
+    "id": "solana_synthetic_23",
+    "type": "trade",
+    "attributes": {
+     "block_number": 299999977,
+     "tx_hash": "SYNDEMoTx1231111111111111111111111111111111111111111111111111111111111111111111111",
+     "tx_from_address": "SYNDEMoClmWd1111111111111111111111111111111",
+     "from_token_amount": "1",
+     "to_token_amount": "1",
+     "price_from_in_usd": "1",
+     "price_to_in_usd": "1",
+     "block_timestamp": "2026-12-02T03:17:30Z",
+     "kind": "buy",
+     "volume_in_usd": "190",
+     "is_anomalous": false
+    }
+   },
+   {
+    "id": "solana_synthetic_24",
+    "type": "trade",
+    "attributes": {
+     "block_number": 299999976,
+     "tx_hash": "SYNDEMoTx1241111111111111111111111111111111111111111111111111111111111111111111111",
+     "tx_from_address": "SYNDEMoClmWe1111111111111111111111111111111",
+     "from_token_amount": "1",
+     "to_token_amount": "1",
+     "price_from_in_usd": "1",
+     "price_to_in_usd": "1",
+     "block_timestamp": "2026-12-02T03:14:30Z",
+     "kind": "sell",
+     "volume_in_usd": "225",
+     "is_anomalous": false
+    }
+   },
+   {
+    "id": "solana_synthetic_25",
+    "type": "trade",
+    "attributes": {
+     "block_number": 299999975,
+     "tx_hash": "SYNDEMoTx1251111111111111111111111111111111111111111111111111111111111111111111111",
+     "tx_from_address": "SYNDEMoClmWf1111111111111111111111111111111",
+     "from_token_amount": "1",
+     "to_token_amount": "1",
+     "price_from_in_usd": "1",
+     "price_to_in_usd": "1",
+     "block_timestamp": "2026-12-02T03:11:30Z",
+     "kind": "buy",
+     "volume_in_usd": "260",
+     "is_anomalous": false
+    }
+   },
+   {
+    "id": "solana_synthetic_26",
+    "type": "trade",
+    "attributes": {
+     "block_number": 299999974,
+     "tx_hash": "SYNDEMoTx1261111111111111111111111111111111111111111111111111111111111111111111111",
+     "tx_from_address": "SYNDEMoClmWg1111111111111111111111111111111",
+     "from_token_amount": "1",
+     "to_token_amount": "1",
+     "price_from_in_usd": "1",
+     "price_to_in_usd": "1",
+     "block_timestamp": "2026-12-02T03:08:30Z",
+     "kind": "sell",
+     "volume_in_usd": "295",
+     "is_anomalous": false
+    }
+   },
+   {
+    "id": "solana_synthetic_27",
+    "type": "trade",
+    "attributes": {
+     "block_number": 299999973,
+     "tx_hash": "SYNDEMoTx1271111111111111111111111111111111111111111111111111111111111111111111111",
+     "tx_from_address": "SYNDEMoClmWh1111111111111111111111111111111",
+     "from_token_amount": "1",
+     "to_token_amount": "1",
+     "price_from_in_usd": "1",
+     "price_to_in_usd": "1",
+     "block_timestamp": "2026-12-02T03:05:30Z",
+     "kind": "buy",
+     "volume_in_usd": "330",
+     "is_anomalous": false
+    }
+   },
+   {
+    "id": "solana_synthetic_28",
+    "type": "trade",
+    "attributes": {
+     "block_number": 299999972,
+     "tx_hash": "SYNDEMoTx1281111111111111111111111111111111111111111111111111111111111111111111111",
+     "tx_from_address": "SYNDEMoClmWi1111111111111111111111111111111",
+     "from_token_amount": "1",
+     "to_token_amount": "1",
+     "price_from_in_usd": "1",
+     "price_to_in_usd": "1",
+     "block_timestamp": "2026-12-02T03:02:30Z",
+     "kind": "sell",
+     "volume_in_usd": "120",
+     "is_anomalous": false
+    }
+   },
+   {
+    "id": "solana_synthetic_29",
+    "type": "trade",
+    "attributes": {
+     "block_number": 299999971,
+     "tx_hash": "SYNDEMoTx1291111111111111111111111111111111111111111111111111111111111111111111111",
+     "tx_from_address": "SYNDEMoClmWj1111111111111111111111111111111",
+     "from_token_amount": "1",
+     "to_token_amount": "1",
+     "price_from_in_usd": "1",
+     "price_to_in_usd": "1",
+     "block_timestamp": "2026-12-02T02:59:30Z",
+     "kind": "buy",
+     "volume_in_usd": "155",
+     "is_anomalous": false
+    }
+   },
+   {
+    "id": "solana_synthetic_30",
+    "type": "trade",
+    "attributes": {
+     "block_number": 299999970,
+     "tx_hash": "SYNDEMoTx1301111111111111111111111111111111111111111111111111111111111111111111111",
+     "tx_from_address": "SYNDEMoClmWa1111111111111111111111111111111",
+     "from_token_amount": "1",
+     "to_token_amount": "1",
+     "price_from_in_usd": "1",
+     "price_to_in_usd": "1",
+     "block_timestamp": "2026-12-02T02:56:30Z",
+     "kind": "sell",
+     "volume_in_usd": "190",
+     "is_anomalous": false
+    }
+   },
+   {
+    "id": "solana_synthetic_31",
+    "type": "trade",
+    "attributes": {
+     "block_number": 299999969,
+     "tx_hash": "SYNDEMoTx1311111111111111111111111111111111111111111111111111111111111111111111111",
+     "tx_from_address": "SYNDEMoClmWb1111111111111111111111111111111",
+     "from_token_amount": "1",
+     "to_token_amount": "1",
+     "price_from_in_usd": "1",
+     "price_to_in_usd": "1",
+     "block_timestamp": "2026-12-02T02:53:30Z",
+     "kind": "buy",
+     "volume_in_usd": "225",
+     "is_anomalous": false
+    }
+   },
+   {
+    "id": "solana_synthetic_32",
+    "type": "trade",
+    "attributes": {
+     "block_number": 299999968,
+     "tx_hash": "SYNDEMoTx1321111111111111111111111111111111111111111111111111111111111111111111111",
+     "tx_from_address": "SYNDEMoClmWc1111111111111111111111111111111",
+     "from_token_amount": "1",
+     "to_token_amount": "1",
+     "price_from_in_usd": "1",
+     "price_to_in_usd": "1",
+     "block_timestamp": "2026-12-02T02:50:30Z",
+     "kind": "sell",
+     "volume_in_usd": "260",
+     "is_anomalous": false
+    }
+   },
+   {
+    "id": "solana_synthetic_33",
+    "type": "trade",
+    "attributes": {
+     "block_number": 299999967,
+     "tx_hash": "SYNDEMoTx1331111111111111111111111111111111111111111111111111111111111111111111111",
+     "tx_from_address": "SYNDEMoClmWd1111111111111111111111111111111",
+     "from_token_amount": "1",
+     "to_token_amount": "1",
+     "price_from_in_usd": "1",
+     "price_to_in_usd": "1",
+     "block_timestamp": "2026-12-02T02:47:30Z",
+     "kind": "buy",
+     "volume_in_usd": "295",
+     "is_anomalous": false
+    }
+   },
+   {
+    "id": "solana_synthetic_34",
+    "type": "trade",
+    "attributes": {
+     "block_number": 299999966,
+     "tx_hash": "SYNDEMoTx1341111111111111111111111111111111111111111111111111111111111111111111111",
+     "tx_from_address": "SYNDEMoClmWe1111111111111111111111111111111",
+     "from_token_amount": "1",
+     "to_token_amount": "1",
+     "price_from_in_usd": "1",
+     "price_to_in_usd": "1",
+     "block_timestamp": "2026-12-02T02:44:30Z",
+     "kind": "sell",
+     "volume_in_usd": "330",
+     "is_anomalous": false
+    }
+   },
+   {
+    "id": "solana_synthetic_35",
+    "type": "trade",
+    "attributes": {
+     "block_number": 299999965,
+     "tx_hash": "SYNDEMoTx1351111111111111111111111111111111111111111111111111111111111111111111111",
+     "tx_from_address": "SYNDEMoClmWf1111111111111111111111111111111",
+     "from_token_amount": "1",
+     "to_token_amount": "1",
+     "price_from_in_usd": "1",
+     "price_to_in_usd": "1",
+     "block_timestamp": "2026-12-02T02:41:30Z",
+     "kind": "buy",
+     "volume_in_usd": "120",
+     "is_anomalous": false
+    }
+   },
+   {
+    "id": "solana_synthetic_36",
+    "type": "trade",
+    "attributes": {
+     "block_number": 299999964,
+     "tx_hash": "SYNDEMoTx1361111111111111111111111111111111111111111111111111111111111111111111111",
+     "tx_from_address": "SYNDEMoClmWg1111111111111111111111111111111",
+     "from_token_amount": "1",
+     "to_token_amount": "1",
+     "price_from_in_usd": "1",
+     "price_to_in_usd": "1",
+     "block_timestamp": "2026-12-02T02:38:30Z",
+     "kind": "sell",
+     "volume_in_usd": "155",
+     "is_anomalous": false
+    }
+   },
+   {
+    "id": "solana_synthetic_37",
+    "type": "trade",
+    "attributes": {
+     "block_number": 299999963,
+     "tx_hash": "SYNDEMoTx1371111111111111111111111111111111111111111111111111111111111111111111111",
+     "tx_from_address": "SYNDEMoClmWh1111111111111111111111111111111",
+     "from_token_amount": "1",
+     "to_token_amount": "1",
+     "price_from_in_usd": "1",
+     "price_to_in_usd": "1",
+     "block_timestamp": "2026-12-02T02:35:30Z",
+     "kind": "buy",
+     "volume_in_usd": "190",
+     "is_anomalous": false
+    }
+   },
+   {
+    "id": "solana_synthetic_38",
+    "type": "trade",
+    "attributes": {
+     "block_number": 299999962,
+     "tx_hash": "SYNDEMoTx1381111111111111111111111111111111111111111111111111111111111111111111111",
+     "tx_from_address": "SYNDEMoClmWi1111111111111111111111111111111",
+     "from_token_amount": "1",
+     "to_token_amount": "1",
+     "price_from_in_usd": "1",
+     "price_to_in_usd": "1",
+     "block_timestamp": "2026-12-02T02:32:30Z",
+     "kind": "sell",
+     "volume_in_usd": "225",
+     "is_anomalous": false
+    }
+   },
+   {
+    "id": "solana_synthetic_39",
+    "type": "trade",
+    "attributes": {
+     "block_number": 299999961,
+     "tx_hash": "SYNDEMoTx1391111111111111111111111111111111111111111111111111111111111111111111111",
+     "tx_from_address": "SYNDEMoClmWj1111111111111111111111111111111",
+     "from_token_amount": "1",
+     "to_token_amount": "1",
+     "price_from_in_usd": "1",
+     "price_to_in_usd": "1",
+     "block_timestamp": "2026-12-02T02:29:30Z",
+     "kind": "buy",
+     "volume_in_usd": "260",
+     "is_anomalous": false
+    }
+   },
+   {
+    "id": "solana_synthetic_40",
+    "type": "trade",
+    "attributes": {
+     "block_number": 299999960,
+     "tx_hash": "SYNDEMoTx1401111111111111111111111111111111111111111111111111111111111111111111111",
+     "tx_from_address": "SYNDEMoClmWa1111111111111111111111111111111",
+     "from_token_amount": "1",
+     "to_token_amount": "1",
+     "price_from_in_usd": "1",
+     "price_to_in_usd": "1",
+     "block_timestamp": "2026-12-02T02:26:30Z",
+     "kind": "sell",
+     "volume_in_usd": "295",
+     "is_anomalous": false
+    }
+   },
+   {
+    "id": "solana_synthetic_41",
+    "type": "trade",
+    "attributes": {
+     "block_number": 299999959,
+     "tx_hash": "SYNDEMoTx1411111111111111111111111111111111111111111111111111111111111111111111111",
+     "tx_from_address": "SYNDEMoClmWb1111111111111111111111111111111",
+     "from_token_amount": "1",
+     "to_token_amount": "1",
+     "price_from_in_usd": "1",
+     "price_to_in_usd": "1",
+     "block_timestamp": "2026-12-02T02:23:30Z",
+     "kind": "buy",
+     "volume_in_usd": "330",
+     "is_anomalous": false
+    }
+   },
+   {
+    "id": "solana_synthetic_42",
+    "type": "trade",
+    "attributes": {
+     "block_number": 299999958,
+     "tx_hash": "SYNDEMoTx1421111111111111111111111111111111111111111111111111111111111111111111111",
+     "tx_from_address": "SYNDEMoClmWc1111111111111111111111111111111",
+     "from_token_amount": "1",
+     "to_token_amount": "1",
+     "price_from_in_usd": "1",
+     "price_to_in_usd": "1",
+     "block_timestamp": "2026-12-02T02:20:30Z",
+     "kind": "sell",
+     "volume_in_usd": "120",
+     "is_anomalous": false
+    }
+   },
+   {
+    "id": "solana_synthetic_43",
+    "type": "trade",
+    "attributes": {
+     "block_number": 299999957,
+     "tx_hash": "SYNDEMoTx1431111111111111111111111111111111111111111111111111111111111111111111111",
+     "tx_from_address": "SYNDEMoClmWd1111111111111111111111111111111",
+     "from_token_amount": "1",
+     "to_token_amount": "1",
+     "price_from_in_usd": "1",
+     "price_to_in_usd": "1",
+     "block_timestamp": "2026-12-02T02:17:30Z",
+     "kind": "buy",
+     "volume_in_usd": "155",
+     "is_anomalous": false
+    }
+   },
+   {
+    "id": "solana_synthetic_44",
+    "type": "trade",
+    "attributes": {
+     "block_number": 299999956,
+     "tx_hash": "SYNDEMoTx1441111111111111111111111111111111111111111111111111111111111111111111111",
+     "tx_from_address": "SYNDEMoClmWe1111111111111111111111111111111",
+     "from_token_amount": "1",
+     "to_token_amount": "1",
+     "price_from_in_usd": "1",
+     "price_to_in_usd": "1",
+     "block_timestamp": "2026-12-02T02:14:30Z",
+     "kind": "sell",
+     "volume_in_usd": "190",
+     "is_anomalous": false
+    }
+   },
+   {
+    "id": "solana_synthetic_45",
+    "type": "trade",
+    "attributes": {
+     "block_number": 299999955,
+     "tx_hash": "SYNDEMoTx1451111111111111111111111111111111111111111111111111111111111111111111111",
+     "tx_from_address": "SYNDEMoClmWf1111111111111111111111111111111",
+     "from_token_amount": "1",
+     "to_token_amount": "1",
+     "price_from_in_usd": "1",
+     "price_to_in_usd": "1",
+     "block_timestamp": "2026-12-02T02:11:30Z",
+     "kind": "buy",
+     "volume_in_usd": "225",
+     "is_anomalous": false
+    }
+   },
+   {
+    "id": "solana_synthetic_46",
+    "type": "trade",
+    "attributes": {
+     "block_number": 299999954,
+     "tx_hash": "SYNDEMoTx1461111111111111111111111111111111111111111111111111111111111111111111111",
+     "tx_from_address": "SYNDEMoClmWg1111111111111111111111111111111",
+     "from_token_amount": "1",
+     "to_token_amount": "1",
+     "price_from_in_usd": "1",
+     "price_to_in_usd": "1",
+     "block_timestamp": "2026-12-02T02:08:30Z",
+     "kind": "sell",
+     "volume_in_usd": "260",
+     "is_anomalous": false
+    }
+   },
+   {
+    "id": "solana_synthetic_47",
+    "type": "trade",
+    "attributes": {
+     "block_number": 299999953,
+     "tx_hash": "SYNDEMoTx1471111111111111111111111111111111111111111111111111111111111111111111111",
+     "tx_from_address": "SYNDEMoClmWh1111111111111111111111111111111",
+     "from_token_amount": "1",
+     "to_token_amount": "1",
+     "price_from_in_usd": "1",
+     "price_to_in_usd": "1",
+     "block_timestamp": "2026-12-02T02:05:30Z",
+     "kind": "buy",
+     "volume_in_usd": "295",
+     "is_anomalous": false
+    }
+   },
+   {
+    "id": "solana_synthetic_48",
+    "type": "trade",
+    "attributes": {
+     "block_number": 299999952,
+     "tx_hash": "SYNDEMoTx1481111111111111111111111111111111111111111111111111111111111111111111111",
+     "tx_from_address": "SYNDEMoClmWi1111111111111111111111111111111",
+     "from_token_amount": "1",
+     "to_token_amount": "1",
+     "price_from_in_usd": "1",
+     "price_to_in_usd": "1",
+     "block_timestamp": "2026-12-02T02:02:30Z",
+     "kind": "sell",
+     "volume_in_usd": "330",
+     "is_anomalous": false
+    }
+   },
+   {
+    "id": "solana_synthetic_49",
+    "type": "trade",
+    "attributes": {
+     "block_number": 299999951,
+     "tx_hash": "SYNDEMoTx1491111111111111111111111111111111111111111111111111111111111111111111111",
+     "tx_from_address": "SYNDEMoClmWj1111111111111111111111111111111",
+     "from_token_amount": "1",
+     "to_token_amount": "1",
+     "price_from_in_usd": "1",
+     "price_to_in_usd": "1",
+     "block_timestamp": "2026-12-02T01:59:30Z",
+     "kind": "buy",
+     "volume_in_usd": "120",
+     "is_anomalous": false
+    }
+   },
+   {
+    "id": "solana_synthetic_50",
+    "type": "trade",
+    "attributes": {
+     "block_number": 299999950,
+     "tx_hash": "SYNDEMoTx1501111111111111111111111111111111111111111111111111111111111111111111111",
+     "tx_from_address": "SYNDEMoClmWa1111111111111111111111111111111",
+     "from_token_amount": "1",
+     "to_token_amount": "1",
+     "price_from_in_usd": "1",
+     "price_to_in_usd": "1",
+     "block_timestamp": "2026-12-02T01:56:30Z",
+     "kind": "sell",
+     "volume_in_usd": "155",
+     "is_anomalous": false
+    }
+   },
+   {
+    "id": "solana_synthetic_51",
+    "type": "trade",
+    "attributes": {
+     "block_number": 299999949,
+     "tx_hash": "SYNDEMoTx1511111111111111111111111111111111111111111111111111111111111111111111111",
+     "tx_from_address": "SYNDEMoClmWb1111111111111111111111111111111",
+     "from_token_amount": "1",
+     "to_token_amount": "1",
+     "price_from_in_usd": "1",
+     "price_to_in_usd": "1",
+     "block_timestamp": "2026-12-02T01:53:30Z",
+     "kind": "buy",
+     "volume_in_usd": "190",
+     "is_anomalous": false
+    }
+   },
+   {
+    "id": "solana_synthetic_52",
+    "type": "trade",
+    "attributes": {
+     "block_number": 299999948,
+     "tx_hash": "SYNDEMoTx1521111111111111111111111111111111111111111111111111111111111111111111111",
+     "tx_from_address": "SYNDEMoClmWc1111111111111111111111111111111",
+     "from_token_amount": "1",
+     "to_token_amount": "1",
+     "price_from_in_usd": "1",
+     "price_to_in_usd": "1",
+     "block_timestamp": "2026-12-02T01:50:30Z",
+     "kind": "sell",
+     "volume_in_usd": "225",
+     "is_anomalous": false
+    }
+   },
+   {
+    "id": "solana_synthetic_53",
+    "type": "trade",
+    "attributes": {
+     "block_number": 299999947,
+     "tx_hash": "SYNDEMoTx1531111111111111111111111111111111111111111111111111111111111111111111111",
+     "tx_from_address": "SYNDEMoClmWd1111111111111111111111111111111",
+     "from_token_amount": "1",
+     "to_token_amount": "1",
+     "price_from_in_usd": "1",
+     "price_to_in_usd": "1",
+     "block_timestamp": "2026-12-02T01:47:30Z",
+     "kind": "buy",
+     "volume_in_usd": "260",
+     "is_anomalous": false
+    }
+   },
+   {
+    "id": "solana_synthetic_54",
+    "type": "trade",
+    "attributes": {
+     "block_number": 299999946,
+     "tx_hash": "SYNDEMoTx1541111111111111111111111111111111111111111111111111111111111111111111111",
+     "tx_from_address": "SYNDEMoClmWe1111111111111111111111111111111",
+     "from_token_amount": "1",
+     "to_token_amount": "1",
+     "price_from_in_usd": "1",
+     "price_to_in_usd": "1",
+     "block_timestamp": "2026-12-02T01:44:30Z",
+     "kind": "sell",
+     "volume_in_usd": "295",
+     "is_anomalous": false
+    }
+   },
+   {
+    "id": "solana_synthetic_55",
+    "type": "trade",
+    "attributes": {
+     "block_number": 299999945,
+     "tx_hash": "SYNDEMoTx1551111111111111111111111111111111111111111111111111111111111111111111111",
+     "tx_from_address": "SYNDEMoClmWf1111111111111111111111111111111",
+     "from_token_amount": "1",
+     "to_token_amount": "1",
+     "price_from_in_usd": "1",
+     "price_to_in_usd": "1",
+     "block_timestamp": "2026-12-02T01:41:30Z",
+     "kind": "buy",
+     "volume_in_usd": "330",
+     "is_anomalous": false
+    }
+   },
+   {
+    "id": "solana_synthetic_56",
+    "type": "trade",
+    "attributes": {
+     "block_number": 299999944,
+     "tx_hash": "SYNDEMoTx1561111111111111111111111111111111111111111111111111111111111111111111111",
+     "tx_from_address": "SYNDEMoClmWg1111111111111111111111111111111",
+     "from_token_amount": "1",
+     "to_token_amount": "1",
+     "price_from_in_usd": "1",
+     "price_to_in_usd": "1",
+     "block_timestamp": "2026-12-02T01:38:30Z",
+     "kind": "sell",
+     "volume_in_usd": "120",
+     "is_anomalous": false
+    }
+   },
+   {
+    "id": "solana_synthetic_57",
+    "type": "trade",
+    "attributes": {
+     "block_number": 299999943,
+     "tx_hash": "SYNDEMoTx1571111111111111111111111111111111111111111111111111111111111111111111111",
+     "tx_from_address": "SYNDEMoClmWh1111111111111111111111111111111",
+     "from_token_amount": "1",
+     "to_token_amount": "1",
+     "price_from_in_usd": "1",
+     "price_to_in_usd": "1",
+     "block_timestamp": "2026-12-02T01:35:30Z",
+     "kind": "buy",
+     "volume_in_usd": "155",
+     "is_anomalous": false
+    }
+   },
+   {
+    "id": "solana_synthetic_58",
+    "type": "trade",
+    "attributes": {
+     "block_number": 299999942,
+     "tx_hash": "SYNDEMoTx1581111111111111111111111111111111111111111111111111111111111111111111111",
+     "tx_from_address": "SYNDEMoClmWi1111111111111111111111111111111",
+     "from_token_amount": "1",
+     "to_token_amount": "1",
+     "price_from_in_usd": "1",
+     "price_to_in_usd": "1",
+     "block_timestamp": "2026-12-02T01:32:30Z",
+     "kind": "sell",
+     "volume_in_usd": "190",
+     "is_anomalous": false
+    }
+   },
+   {
+    "id": "solana_synthetic_59",
+    "type": "trade",
+    "attributes": {
+     "block_number": 299999941,
+     "tx_hash": "SYNDEMoTx1591111111111111111111111111111111111111111111111111111111111111111111111",
+     "tx_from_address": "SYNDEMoClmWj1111111111111111111111111111111",
+     "from_token_amount": "1",
+     "to_token_amount": "1",
+     "price_from_in_usd": "1",
+     "price_to_in_usd": "1",
+     "block_timestamp": "2026-12-02T01:29:30Z",
+     "kind": "buy",
+     "volume_in_usd": "225",
+     "is_anomalous": false
+    }
+   }
+  ]
+ }
+}

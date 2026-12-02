@@ -1,0 +1,13 @@
+{
+ "_recorded": true,
+ "_recorded_at": "2026-12-02T04:25:44.623Z",
+ "status": 404,
+ "request": {
+  "endpoint": "GET /coins/{id}/contract/{contract_address}",
+  "path": "/coins/solana/contract/GeGrjnLfeHs5snvTRrVZMcHjtKbceiZ5iLa2m8Uvpump",
+  "params": {}
+ },
+ "response": {
+  "error": "coin not found"
+ }
+}

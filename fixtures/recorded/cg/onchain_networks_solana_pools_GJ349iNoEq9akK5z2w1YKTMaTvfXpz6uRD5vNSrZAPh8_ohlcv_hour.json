@@ -1,0 +1,45 @@
+{
+ "_recorded": true,
+ "_recorded_at": "2026-12-02T05:01:32.329Z",
+ "request": {
+  "endpoint": "GET /onchain/networks/{network}/pools/{pool_address}/ohlcv/{timeframe}",
+  "path": "/onchain/networks/solana/pools/GJ349iNoEq9akK5z2w1YKTMaTvfXpz6uRD5vNSrZAPh8/ohlcv/hour",
+  "params": {
+   "aggregate": 1,
+   "limit": 72,
+   "currency": "usd"
+  }
+ },
+ "response": {
+  "data": {
+   "id": "728a3207-2ecf-4bc6-b473-e9f6520afb6d",
+   "type": "ohlcv_request_response",
+   "attributes": {
+    "ohlcv_list": [
+     [
+      1796158800,
+      0.366786735128237,
+      0.3682406778541932,
+      0.3499495549066454,
+      0.3499495549066454,
+      8225.796697012527
+     ]
+    ]
+   }
+  },
+  "meta": {
+   "base": {
+    "name": "Super Thick Oversized Natural Knockers",
+    "symbol": "STONK",
+    "coingecko_coin_id": null,
+    "address": "367vunTZBux9UWLszoY9LUFKPBKgXmT1oMjiEjivRH1P"
+   },
+   "quote": {
+    "name": "STONK",
+    "symbol": "STONK",
+    "coingecko_coin_id": "stonk-3",
+    "address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx"
+   }
+  }
+ }
+}

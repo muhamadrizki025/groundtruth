@@ -1,0 +1,28 @@
+{
+ "_recorded": true,
+ "_recorded_at": "2026-12-02T04:59:04.754Z",
+ "request": {
+  "base_url": "https://openrouter.ai/api/v1",
+  "models": [
+   "nvidia/nemotron-3.5-super-vl:free",
+   "baidu/ernie-5.5-flash-preview:free",
+   "scaledown/toolcall:free",
+   "nvidia/nemotron-3.5-lightning:free"
+  ]
+ },
+ "response": {
+  "model": "nvidia/nemotron-3.5-super-vl:free",
+  "steps": [
+   {
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "content": "POINTLESS: risk ELEVATED\n\nPOINTLESS is a newly launched Pump Fun token with revoked authorities but extremely thin liquidity, an 84.4% one-hour drawdown, and conflicting developer-holder data, so treat it as high-risk for any position size.\n\n• Mint authority and freeze authority are both revoked (null) per CoinGecko and Solana RPC [E1, E9].\n• Total liquidity is $13.7K [E2], too thin for meaningful size.\n• 24h volume is 57.326x liquidity [E13], consistent with bot churn or wash trading rather than organic demand.\n• Main pool age is 0.957 hours [E3].\n• Max drawdown over the last hour is 84.4% [E5].\n• GT Score is 27.9 out of 100 [E1].\n• Raw top-10 concentration is 34.2% [E7], though 11.9% of that is labeled pool/program-controlled supply [E12].\n• Developer wallet balance sources disagree: CoinGecko 5.26% vs chain 0.78% now [E7, E11]; chain data is current [E9, E11].\n\nCheck next: Confirm whether the developer wallet (bLz3…sJW1) has moved or sold tokens since CoinGecko last indexed it.",
+    "tool_calls": []
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 5252,
+   "completion_tokens": 3328
+  },
+  "failures": []
+ }
+}

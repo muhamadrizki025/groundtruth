@@ -1,0 +1,38 @@
+{
+ "_recorded": true,
+ "_recorded_at": "2026-12-02T04:58:33.799Z",
+ "request": {
+  "method": "getMultipleAccounts",
+  "params": [
+   [
+    "3U2wvAp8Q15P1jRcCNcWkPqLtwLKeD2yoLPz3xtXNivk"
+   ],
+   {
+    "encoding": "jsonParsed",
+    "commitment": "confirmed"
+   }
+  ]
+ },
+ "response": {
+  "jsonrpc": "2.0",
+  "result": {
+   "context": {
+    "apiVersion": "4.4.2",
+    "slot": 476442603
+   },
+   "value": [
+    {
+     "data": [
+      "",
+      "base64"
+     ],
+     "executable": false,
+     "lamports": 105981896,
+     "owner": "11111111111111111111111111111111",
+     "rentEpoch": 18446744073709552000,
+     "space": 0
+    }
+   ]
+  }
+ }
+}

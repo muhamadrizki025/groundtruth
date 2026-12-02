@@ -1,0 +1,164 @@
+{
+ "_synthetic": true,
+ "_note": "SYNTHETIC: hand-built from documented response shapes; values are invented for the offline demo.",
+ "response": {
+  "jsonrpc": "2.0",
+  "result": {
+   "context": {
+    "slot": 300000000
+   },
+   "value": [
+    {
+     "data": {
+      "parsed": {
+       "info": {
+        "owner": "SYNDEMoPooLCaLm111111111111111111111111111",
+        "isNative": false,
+        "state": "initialized"
+       },
+       "type": "account"
+      },
+      "program": "spl-token",
+      "space": 165
+     },
+     "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+    },
+    {
+     "data": {
+      "parsed": {
+       "info": {
+        "owner": "SYNDEMoClmWa1111111111111111111111111111111",
+        "isNative": false,
+        "state": "initialized"
+       },
+       "type": "account"
+      },
+      "program": "spl-token",
+      "space": 165
+     },
+     "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+    },
+    {
+     "data": {
+      "parsed": {
+       "info": {
+        "owner": "SYNDEMoClmWb1111111111111111111111111111111",
+        "isNative": false,
+        "state": "initialized"
+       },
+       "type": "account"
+      },
+      "program": "spl-token",
+      "space": 165
+     },
+     "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+    },
+    {
+     "data": {
+      "parsed": {
+       "info": {
+        "owner": "SYNDEMoClmWc1111111111111111111111111111111",
+        "isNative": false,
+        "state": "initialized"
+       },
+       "type": "account"
+      },
+      "program": "spl-token",
+      "space": 165
+     },
+     "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+    },
+    {
+     "data": {
+      "parsed": {
+       "info": {
+        "owner": "SYNDEMoClmWd1111111111111111111111111111111",
+        "isNative": false,
+        "state": "initialized"
+       },
+       "type": "account"
+      },
+      "program": "spl-token",
+      "space": 165
+     },
+     "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+    },
+    {
+     "data": {
+      "parsed": {
+       "info": {
+        "owner": "SYNDEMoClmWe1111111111111111111111111111111",
+        "isNative": false,
+        "state": "initialized"
+       },
+       "type": "account"
+      },
+      "program": "spl-token",
+      "space": 165
+     },
+     "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+    },
+    {
+     "data": {
+      "parsed": {
+       "info": {
+        "owner": "SYNDEMoClmWf1111111111111111111111111111111",
+        "isNative": false,
+        "state": "initialized"
+       },
+       "type": "account"
+      },
+      "program": "spl-token",
+      "space": 165
+     },
+     "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+    },
+    {
+     "data": {
+      "parsed": {
+       "info": {
+        "owner": "SYNDEMoClmWg1111111111111111111111111111111",
+        "isNative": false,
+        "state": "initialized"
+       },
+       "type": "account"
+      },
+      "program": "spl-token",
+      "space": 165
+     },
+     "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+    },
+    {
+     "data": {
+      "parsed": {
+       "info": {
+        "owner": "SYNDEMoClmWh1111111111111111111111111111111",
+        "isNative": false,
+        "state": "initialized"
+       },
+       "type": "account"
+      },
+      "program": "spl-token",
+      "space": 165
+     },
+     "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+    },
+    {
+     "data": {
+      "parsed": {
+       "info": {
+        "owner": "SYNDEMoClmWi1111111111111111111111111111111",
+        "isNative": false,
+        "state": "initialized"
+       },
+       "type": "account"
+      },
+      "program": "spl-token",
+      "space": 165
+     },
+     "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+    }
+   ]
+  }
+ }
+}

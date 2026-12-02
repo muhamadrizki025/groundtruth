@@ -1,0 +1,56 @@
+{
+ "_synthetic": true,
+ "_note": "SYNTHETIC: hand-built from documented response shapes; values are invented for the offline demo.",
+ "response": {
+  "data": {
+   "id": "solana_SYNDEMoCaLmMint1111111111111111111111111pump",
+   "type": "token",
+   "attributes": {
+    "address": "SYNDEMoCaLmMint1111111111111111111111111pump",
+    "name": "Synthetic Calm Demo",
+    "symbol": "SYNCALM",
+    "decimals": 6,
+    "image_url": null,
+    "image": {},
+    "banner_image_url": null,
+    "coingecko_coin_id": null,
+    "websites": [
+     "https://example.invalid"
+    ],
+    "discord_url": null,
+    "farcaster_url": null,
+    "zora_url": null,
+    "telegram_handle": null,
+    "twitter_handle": "synthetic_demo",
+    "description": "Synthetic demo token. Not real.",
+    "gt_score": 78.5,
+    "gt_score_details": {
+     "pool": 78.5,
+     "transaction": 78.5,
+     "creation": 50,
+     "info": 100,
+     "holders": 78.5
+    },
+    "gt_verified": false,
+    "categories": [],
+    "gt_category_ids": [],
+    "holders": {
+     "count": 5810,
+     "distribution_percentage": {
+      "top_10": "36.9",
+      "11_20": "8.1",
+      "21_40": "6.3",
+      "rest": "48.7"
+     },
+     "last_updated": "2026-12-02T03:26:30Z"
+    },
+    "mint_authority": "no",
+    "freeze_authority": "no",
+    "is_honeypot": "unknown",
+    "is_nsfw": false,
+    "developer_address": "SYNDEMoDev1111111111111111111111111111111111",
+    "developer_holding_percentage": "1.2"
+   }
+  }
+ }
+}

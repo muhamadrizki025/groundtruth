@@ -1,0 +1,28 @@
+{
+ "_recorded": true,
+ "_recorded_at": "2026-12-02T04:58:26.988Z",
+ "request": {
+  "base_url": "https://openrouter.ai/api/v1",
+  "models": [
+   "nvidia/nemotron-3.5-super-vl:free",
+   "baidu/ernie-5.5-flash-preview:free",
+   "scaledown/toolcall:free",
+   "nvidia/nemotron-3.5-lightning:free"
+  ]
+ },
+ "response": {
+  "model": "nvidia/nemotron-3.5-super-vl:free",
+  "steps": [
+   {
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "content": "JUP: risk MODERATE\n\nJupiter is an established DEX aggregator with revoked authorities [E1][E15], but 59.9% of supply sits in unidentified program-controlled PDAs [E18] and one wallet drives 55.7% of recent main-pool volume [E7], so treat as moderate risk.\n\n- Mint and freeze authority are revoked (null) on-chain [E15]; GeckoTerminal agrees [E1]; program is spl-token with no risky extensions [E15].\n- Main Meteora pool liquidity $1.65M [E3]; total on-chain liquidity $3.45M [E2], or 0.209% of FDV [E19]; Orca pool adds $498K [E4].\n- Top 10 holders hold 64.6% of supply [E8][E16]; 61.3% of that is labeled [E18]; 59.9% of supply is in program-controlled PDAs whose program could not be identified [E18]; top wallet is 24.8% worth $409M [E8].\n- Main pool 24h: 683 buys vs 824 sells [E3]; buy/sell ratio 0.829 [E19]; one wallet = 55.7% of recent volume [E7]; net flow -$23.5K over 7.62h [E7]; largest trade $25.9K [E7].\n- Cross-checks: supply, decimals, authorities and top-10 concentration agree between CoinGecko and chain; 5 of 6 checks agree, 0 disagreements [E20]; price gap -0.218% [E19].\n- 1 community suspicious-activity report on the main pool [E3]; 4 on the Orca pool [E4]; holders fell 0.3% over 7 days [E9].\n\nCheck next: Identify the program behind the 59.9% of supply in PDAs and its unlock/release schedule.",
+    "tool_calls": []
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 6435,
+   "completion_tokens": 4592
+  },
+  "failures": []
+ }
+}

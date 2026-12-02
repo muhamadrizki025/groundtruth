@@ -1,0 +1,64 @@
+{
+ "_recorded": true,
+ "_recorded_at": "2026-12-02T04:26:16.988Z",
+ "request": {
+  "method": "getAccountInfo",
+  "params": [
+   "HjB9k6AQLfv75DQ57ZJ4gnnAfAQR5swbtMjYoCx1oNp7",
+   {
+    "encoding": "jsonParsed",
+    "commitment": "confirmed"
+   }
+  ]
+ },
+ "response": {
+  "jsonrpc": "2.0",
+  "result": {
+   "context": {
+    "apiVersion": "4.4.2",
+    "slot": 476433571
+   },
+   "value": {
+    "data": {
+     "parsed": {
+      "info": {
+       "decimals": 6,
+       "extensions": [
+        {
+         "extension": "metadataPointer",
+         "state": {
+          "authority": null,
+          "metadataAddress": "HjB9k6AQLfv75DQ57ZJ4gnnAfAQR5swbtMjYoCx1oNp7"
+         }
+        },
+        {
+         "extension": "tokenMetadata",
+         "state": {
+          "additionalMetadata": [],
+          "mint": "HjB9k6AQLfv75DQ57ZJ4gnnAfAQR5swbtMjYoCx1oNp7",
+          "name": "One Coin To Hold Forever",
+          "symbol": "ONE",
+          "updateAuthority": null,
+          "uri": "https://pinata03.quicknode-ipfs.com/ipfs/ipfs/QmYzG1o7koX9ykT32qmezbbCoaqbWvZbdaa9VaHoJgiHJu"
+         }
+        }
+       ],
+       "freezeAuthority": null,
+       "isInitialized": true,
+       "mintAuthority": null,
+       "supply": "1000000000000000"
+      },
+      "type": "mint"
+     },
+     "program": "spl-token-2022",
+     "space": 437
+    },
+    "executable": false,
+    "lamports": 2870200,
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "rentEpoch": 18446744073709552000,
+    "space": 437
+   }
+  }
+ }
+}

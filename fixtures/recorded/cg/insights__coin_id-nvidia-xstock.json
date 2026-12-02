@@ -1,0 +1,54 @@
+{
+ "_recorded": true,
+ "_recorded_at": "2026-12-02T05:01:33.426Z",
+ "request": {
+  "endpoint": "GET /insights",
+  "path": "/insights",
+  "params": {
+   "coin_id": "nvidia-xstock",
+   "per_page": 5
+  }
+ },
+ "response": [
+  {
+   "title": "NVIDIA xStock (NVDAX) Tokenized Balance Adjustment Announced",
+   "description": "An announcement has been made regarding a tokenized balance adjustment for NVIDIA xStock (NVDAX).",
+   "related_coin_ids": [
+    "nvidia-xstock"
+   ],
+   "posted_at": "2026-12-01T22:56:27.918057Z"
+  },
+  {
+   "title": "Nvidia H200 Chips Acquired by PLA-Linked Entity Despite US Restrictions",
+   "description": "A PLA-linked Chinese university procured Nvidia H200 chips despite U.S. export restrictions. This raises regulatory risk and potential downward pressure on NVDAX.",
+   "related_coin_ids": [
+    "nvidia-xstock"
+   ],
+   "posted_at": "2026-11-11T10:56:21.734266Z"
+  },
+  {
+   "title": "NVDAX Expands Accessibility with Poloniex Listing and DeFi Liquidity",
+   "description": "Tokenized NVDA, NVDAX, is now listed on Poloniex. Byreal provides liquidity pools on Solana, and Oak AgentKit enables sending. This boosts accessibility and trading venues.",
+   "related_coin_ids": [
+    "nvidia-xstock"
+   ],
+   "posted_at": "2026-11-11T07:56:13.745528Z"
+  },
+  {
+   "title": "Anthropic's Cloud Commitments Support Long-Term Nvidia GPU Demand",
+   "description": "Anthropic's S-1 reveals over $10 billion in new long-term cloud agreements through 2033. These commitments indicate sustained multi-year GPU demand, positively impacting Nvidia's revenue outlook.",
+   "related_coin_ids": [
+    "nvidia-xstock"
+   ],
+   "posted_at": "2026-11-11T07:56:13.720425Z"
+  },
+  {
+   "title": "U.S. Senator Calls for Nvidia CEO Jensen Huang to Resign",
+   "description": "A senior Republican U.S. Senator publicly called for Nvidia CEO Jensen Huang to resign. This action, citing national-security risks, elevates political and governance concerns for Nvidia and NVDAX.",
+   "related_coin_ids": [
+    "nvidia-xstock"
+   ],
+   "posted_at": "2026-11-11T07:56:13.695317Z"
+  }
+ ]
+}

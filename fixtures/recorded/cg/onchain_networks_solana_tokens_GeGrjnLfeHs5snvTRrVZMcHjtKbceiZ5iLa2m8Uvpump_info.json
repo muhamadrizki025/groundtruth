@@ -1,0 +1,75 @@
+{
+ "_recorded": true,
+ "_recorded_at": "2026-12-02T04:25:44.358Z",
+ "request": {
+  "endpoint": "GET /onchain/networks/{network}/tokens/{address}/info",
+  "path": "/onchain/networks/solana/tokens/GeGrjnLfeHs5snvTRrVZMcHjtKbceiZ5iLa2m8Uvpump/info",
+  "params": {}
+ },
+ "response": {
+  "data": {
+   "id": "solana_GeGrjnLfeHs5snvTRrVZMcHjtKbceiZ5iLa2m8Uvpump",
+   "type": "token",
+   "attributes": {
+    "address": "GeGrjnLfeHs5snvTRrVZMcHjtKbceiZ5iLa2m8Uvpump",
+    "name": "BuffettCoin",
+    "symbol": "BUFFETT",
+    "decimals": 6,
+    "image_url": "https://assets.geckoterminal.com/c5aw97gbb7x6om04lofz6w38mpcb",
+    "image": {
+     "thumb": "https://assets.geckoterminal.com/k30d2mhhl78w1hf12nj7544uq6ps",
+     "small": "https://assets.geckoterminal.com/drt4e7kt44aistwgyzq9p1k9a8hd",
+     "large": "https://assets.geckoterminal.com/c5aw97gbb7x6om04lofz6w38mpcb"
+    },
+    "banner_image_url": null,
+    "coingecko_coin_id": null,
+    "websites": [
+     "https://www.youtube.com/watch?v=HVm7Pfb0ilY&t=149s"
+    ],
+    "discord_url": null,
+    "farcaster_url": null,
+    "zora_url": null,
+    "telegram_handle": null,
+    "twitter_handle": "ddddddd8a/status/2121740630053224763",
+    "description": "Deployed using https://j7tracker.io",
+    "gt_score": 61.55844155844156,
+    "gt_score_details": {
+     "pool": 25.714,
+     "transaction": 100,
+     "creation": 0,
+     "info": 60,
+     "holders": 78.75
+    },
+    "gt_verified": false,
+    "categories": [
+     "Pump Fun"
+    ],
+    "gt_category_ids": [
+     "pump-fun"
+    ],
+    "holders": {
+     "count": 3277,
+     "distribution_percentage": {
+      "top_10": "35.3996",
+      "11_20": "10.6961",
+      "21_40": "10.0859",
+      "rest": "43.8184"
+     },
+     "last_updated": "2026-12-02T04:24:32Z"
+    },
+    "mint_authority": null,
+    "freeze_authority": null,
+    "is_honeypot": "unknown",
+    "is_nsfw": false,
+    "developer_address": "GFMPL3N92nGvuZbq4xHFoJ2eqRTY9HKCT9Xz6sDJ89q8",
+    "developer_holding_percentage": "0.0",
+    "launchpad_details": {
+     "graduation_percentage": 100,
+     "completed": true,
+     "completed_at": "2026-12-01T23:06:18.000Z",
+     "migrated_destination_pool_address": "HbF4gZka29r4tdUf7eJ17i3HfcfrzfK4rfTNGGtN8y4j"
+    }
+   }
+  }
+ }
+}

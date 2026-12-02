@@ -1,0 +1,54 @@
+{
+ "_recorded": true,
+ "_recorded_at": "2026-12-02T04:57:10.495Z",
+ "request": {
+  "endpoint": "GET /insights",
+  "path": "/insights",
+  "params": {
+   "coin_id": "bonk",
+   "per_page": 5
+  }
+ },
+ "response": [
+  {
+   "title": "BONK Surpasses 1 Million Holders on Solana",
+   "description": "According to BSC News, Solscan data indicates BONK now has 1.026 million holders, exceeding WIF's 265,000 on the Solana blockchain.",
+   "related_coin_ids": [
+    "bonk"
+   ],
+   "posted_at": "2026-11-28T08:55:51.527116Z"
+  },
+  {
+   "title": "Bonk (BONK) Sees 7.32% Gain in Meme Sector",
+   "description": "Bonk (BONK) recorded a 7.32% increase over 24 hours. This contributed to the meme sector's overall gain of over 3%.",
+   "related_coin_ids": [
+    "bonk"
+   ],
+   "posted_at": "2026-11-24T02:55:58.614278Z"
+  },
+  {
+   "title": "Bonk-associated BetMode Service Under Maintenance",
+   "description": "A BetMode-powered service, linked to the Bonk account, is temporarily offline for maintenance. Funds and rewards will be accessible upon its return.",
+   "related_coin_ids": [
+    "bonk"
+   ],
+   "posted_at": "2026-11-19T22:55:53.899608Z"
+  },
+  {
+   "title": "Binance Restores BONK Withdrawals on Solana Network",
+   "description": "Binance has re-enabled withdrawals for BONK and other assets on the Solana network. This restoration allows users to access and transfer their BONK tokens.",
+   "related_coin_ids": [
+    "bonk"
+   ],
+   "posted_at": "2026-11-08T11:55:57.817013Z"
+  },
+  {
+   "title": "Binance Re-Enables BONK Solana Withdrawals",
+   "description": "Binance has re-enabled Solana-network withdrawals for BONK, as per official updates. This move restores user access to off-exchange flows and liquidity for the asset.",
+   "related_coin_ids": [
+    "bonk"
+   ],
+   "posted_at": "2026-11-03T07:56:11.469747Z"
+  }
+ ]
+}

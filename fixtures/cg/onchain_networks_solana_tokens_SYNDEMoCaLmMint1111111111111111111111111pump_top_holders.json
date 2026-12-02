@@ -1,0 +1,95 @@
+{
+ "_synthetic": true,
+ "_note": "SYNTHETIC: hand-built from documented response shapes; values are invented for the offline demo.",
+ "response": {
+  "data": {
+   "id": "solana_SYNDEMoCaLmMint1111111111111111111111111pump",
+   "type": "top_holder",
+   "attributes": {
+    "last_updated_at": "2026-12-02T03:26:30Z",
+    "holders": [
+     {
+      "rank": 1,
+      "address": "SYNDEMoClmWa1111111111111111111111111111111",
+      "label": null,
+      "amount": "41000000",
+      "percentage": "4.1",
+      "value": "873300"
+     },
+     {
+      "rank": 2,
+      "address": "SYNDEMoClmWb1111111111111111111111111111111",
+      "label": null,
+      "amount": "40000000",
+      "percentage": "4",
+      "value": "852000"
+     },
+     {
+      "rank": 3,
+      "address": "SYNDEMoClmWc1111111111111111111111111111111",
+      "label": null,
+      "amount": "22000000",
+      "percentage": "2.2",
+      "value": "468600"
+     },
+     {
+      "rank": 4,
+      "address": "SYNDEMoClmWd1111111111111111111111111111111",
+      "label": null,
+      "amount": "15000000",
+      "percentage": "1.5",
+      "value": "319500"
+     },
+     {
+      "rank": 5,
+      "address": "SYNDEMoClmWe1111111111111111111111111111111",
+      "label": null,
+      "amount": "12000000",
+      "percentage": "1.2",
+      "value": "255600"
+     },
+     {
+      "rank": 6,
+      "address": "SYNDEMoClmWf1111111111111111111111111111111",
+      "label": null,
+      "amount": "10000000",
+      "percentage": "1",
+      "value": "213000"
+     },
+     {
+      "rank": 7,
+      "address": "SYNDEMoClmWg1111111111111111111111111111111",
+      "label": null,
+      "amount": "8000000",
+      "percentage": "0.8",
+      "value": "170400"
+     },
+     {
+      "rank": 8,
+      "address": "SYNDEMoClmWh1111111111111111111111111111111",
+      "label": null,
+      "amount": "6000000",
+      "percentage": "0.6",
+      "value": "127800"
+     },
+     {
+      "rank": 9,
+      "address": "SYNDEMoClmWi1111111111111111111111111111111",
+      "label": null,
+      "amount": "5000000",
+      "percentage": "0.5",
+      "value": "106500"
+     },
+     {
+      "rank": 10,
+      "address": "SYNDEMoClmWj1111111111111111111111111111111",
+      "label": null,
+      "amount": "4000000",
+      "percentage": "0.4",
+      "value": "85200"
+     }
+    ]
+   }
+  }
+ }
+}

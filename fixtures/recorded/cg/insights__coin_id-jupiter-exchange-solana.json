@@ -1,0 +1,54 @@
+{
+ "_recorded": true,
+ "_recorded_at": "2026-12-02T04:57:57.954Z",
+ "request": {
+  "endpoint": "GET /insights",
+  "path": "/insights",
+  "params": {
+   "coin_id": "jupiter-exchange-solana",
+   "per_page": 5
+  }
+ },
+ "response": [
+  {
+   "title": "Jupiter Reaches 71% Solana DEX Aggregator Volume, Leads Cross-Chain",
+   "description": "Jupiter recorded $2.044 billion in DEX aggregator volume, leading across chains. Its Solana DEX aggregator volume share reached 71%, the highest since July, per DeFiLlama.",
+   "related_coin_ids": [
+    "jupiter-exchange-solana"
+   ],
+   "posted_at": "2026-11-30T12:56:13.566672Z"
+  },
+  {
+   "title": "Jupiter connects idle USDC to yield, JUP rises 3%",
+   "description": "Jupiter now allows idle USDC on its Offerbook to earn yield in Jupiter Lend while awaiting borrowers. Users need to opt-in once for this feature.",
+   "related_coin_ids": [
+    "jupiter-exchange-solana"
+   ],
+   "posted_at": "2026-11-27T17:55:46.787772Z"
+  },
+  {
+   "title": "JUP staking hits ATH, JUP rises 7%",
+   "description": "JUP token staking achieved a new high of 1.18 billion tokens. This nearly doubles the 594 million recorded in September 2025.",
+   "related_coin_ids": [
+    "jupiter-exchange-solana"
+   ],
+   "posted_at": "2026-11-26T17:55:54.367731Z"
+  },
+  {
+   "title": "Jupiter Perps volume up, JUP rises 7%",
+   "description": "Jupiter Perps processed $4.0 billion in weekly volume, marking a 28% increase. This represents 61% of Solana's on-chain perpetual volume.",
+   "related_coin_ids": [
+    "jupiter-exchange-solana"
+   ],
+   "posted_at": "2026-11-26T17:55:54.349066Z"
+  },
+  {
+   "title": "Meria Finance joins JupSOL validator set, JUP rises 9%",
+   "description": "Meria Finance has joined Jupiter's JupSOL validator set, bringing a compliance focus. This aims to enhance institutional trust and participation in liquid staking.",
+   "related_coin_ids": [
+    "jupiter-exchange-solana"
+   ],
+   "posted_at": "2026-11-26T15:56:04.539533Z"
+  }
+ ]
+}

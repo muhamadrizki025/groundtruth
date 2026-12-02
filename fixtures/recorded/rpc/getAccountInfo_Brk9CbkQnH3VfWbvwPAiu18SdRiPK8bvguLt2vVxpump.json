@@ -1,0 +1,64 @@
+{
+ "_recorded": true,
+ "_recorded_at": "2026-12-02T04:26:17.061Z",
+ "request": {
+  "method": "getAccountInfo",
+  "params": [
+   "Brk9CbkQnH3VfWbvwPAiu18SdRiPK8bvguLt2vVxpump",
+   {
+    "encoding": "jsonParsed",
+    "commitment": "confirmed"
+   }
+  ]
+ },
+ "response": {
+  "jsonrpc": "2.0",
+  "result": {
+   "context": {
+    "apiVersion": "4.4.2",
+    "slot": 476433571
+   },
+   "value": {
+    "data": {
+     "parsed": {
+      "info": {
+       "decimals": 9,
+       "extensions": [
+        {
+         "extension": "metadataPointer",
+         "state": {
+          "authority": null,
+          "metadataAddress": "Brk9CbkQnH3VfWbvwPAiu18SdRiPK8bvguLt2vVxpump"
+         }
+        },
+        {
+         "extension": "tokenMetadata",
+         "state": {
+          "additionalMetadata": [],
+          "mint": "Brk9CbkQnH3VfWbvwPAiu18SdRiPK8bvguLt2vVxpump",
+          "name": "Holmes Glove",
+          "symbol": "HOLGLOVE",
+          "updateAuthority": "TSLvdd1pWpHVjahSpsvCXUbgwsL3JAcvokwaKt1eokM",
+          "uri": "https://ipfs.io/ipfs/QmbmKLizHAbeemqBPCWikNNgnJKivvYrN2gmY1jeJ37Hnm"
+         }
+        }
+       ],
+       "freezeAuthority": null,
+       "isInitialized": true,
+       "mintAuthority": null,
+       "supply": "999999999999189"
+      },
+      "type": "mint"
+     },
+     "program": "spl-token-2022",
+     "space": 405
+    },
+    "executable": false,
+    "lamports": 2707640,
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "rentEpoch": 18446744073709552000,
+    "space": 405
+   }
+  }
+ }
+}

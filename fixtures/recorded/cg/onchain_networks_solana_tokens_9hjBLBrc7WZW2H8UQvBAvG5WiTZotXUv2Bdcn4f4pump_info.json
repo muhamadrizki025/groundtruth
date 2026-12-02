@@ -1,0 +1,75 @@
+{
+ "_recorded": true,
+ "_recorded_at": "2026-12-02T05:01:31.723Z",
+ "request": {
+  "endpoint": "GET /onchain/networks/{network}/tokens/{address}/info",
+  "path": "/onchain/networks/solana/tokens/9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump/info",
+  "params": {}
+ },
+ "response": {
+  "data": {
+   "id": "solana_9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump",
+   "type": "token",
+   "attributes": {
+    "address": "9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump",
+    "name": "DacityCoin",
+    "symbol": "DCTY",
+    "decimals": 6,
+    "image_url": "https://coin-images.coingecko.com/coins/images/102180382/large/dacity.jpg?1795304644",
+    "image": {
+     "thumb": "https://coin-images.coingecko.com/coins/images/102180382/thumb/dacity.jpg?1795304644",
+     "small": "https://coin-images.coingecko.com/coins/images/102180382/small/dacity.jpg?1795304644",
+     "large": "https://coin-images.coingecko.com/coins/images/102180382/large/dacity.jpg?1795304644"
+    },
+    "banner_image_url": null,
+    "coingecko_coin_id": "dacitycoin",
+    "websites": [
+     "https://dcty.xyz"
+    ],
+    "discord_url": null,
+    "farcaster_url": null,
+    "zora_url": null,
+    "telegram_handle": null,
+    "twitter_handle": "DCTY_VI",
+    "description": "",
+    "gt_score": 83.48051948051948,
+    "gt_score_details": {
+     "pool": 77.143,
+     "transaction": 64,
+     "creation": 100,
+     "info": 100,
+     "holders": 93.75
+    },
+    "gt_verified": true,
+    "categories": [
+     "Pump Fun"
+    ],
+    "gt_category_ids": [
+     "pump-fun"
+    ],
+    "holders": {
+     "count": 31891,
+     "distribution_percentage": {
+      "top_10": "25.137",
+      "11_20": "11.1879",
+      "21_40": "13.712",
+      "rest": "49.9631"
+     },
+     "last_updated": "2026-12-02T04:54:42Z"
+    },
+    "mint_authority": "no",
+    "freeze_authority": "no",
+    "is_honeypot": "unknown",
+    "is_nsfw": false,
+    "developer_address": "ByaBjV2mxNP4CdPotbRuDBvcqqZ19Tfi7T5e3HRZdsyY",
+    "developer_holding_percentage": "0.0",
+    "launchpad_details": {
+     "graduation_percentage": 100,
+     "completed": true,
+     "completed_at": "2026-10-20T03:03:29.000Z",
+     "migrated_destination_pool_address": "DChXQ4qFPpNPEDfZLNiwvPhrVuuFGfqEDLAAZbiZHUWf"
+    }
+   }
+  }
+ }
+}

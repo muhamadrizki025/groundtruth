@@ -1,0 +1,105 @@
+{
+ "_synthetic": true,
+ "_note": "SYNTHETIC: hand-built from documented response shapes; values are invented for the offline demo.",
+ "response": {
+  "data": {
+   "id": "solana_SYNDEMoRiskyMint111111111111111111111111pump",
+   "type": "top_holder",
+   "attributes": {
+    "last_updated_at": "2026-12-02T03:26:30Z",
+    "holders": [
+     {
+      "rank": 1,
+      "address": "SYNDEMoRskWa1111111111111111111111111111111",
+      "label": null,
+      "amount": "315000000",
+      "percentage": "31.5",
+      "value": "129780",
+      "explorer_url": "https://solscan.io/account/SYNDEMoRskWa1111111111111111111111111111111"
+     },
+     {
+      "rank": 2,
+      "address": "SYNDEMoRskWb1111111111111111111111111111111",
+      "label": null,
+      "amount": "122000000",
+      "percentage": "12.2",
+      "value": "50264",
+      "explorer_url": "https://solscan.io/account/SYNDEMoRskWb1111111111111111111111111111111"
+     },
+     {
+      "rank": 3,
+      "address": "SYNDEMoRskWc1111111111111111111111111111111",
+      "label": null,
+      "amount": "84000000",
+      "percentage": "8.4",
+      "value": "34608",
+      "explorer_url": "https://solscan.io/account/SYNDEMoRskWc1111111111111111111111111111111"
+     },
+     {
+      "rank": 4,
+      "address": "SYNDEMoRskWd1111111111111111111111111111111",
+      "label": null,
+      "amount": "51000000",
+      "percentage": "5.1",
+      "value": "21012",
+      "explorer_url": "https://solscan.io/account/SYNDEMoRskWd1111111111111111111111111111111"
+     },
+     {
+      "rank": 5,
+      "address": "SYNDEMoRskWe1111111111111111111111111111111",
+      "label": null,
+      "amount": "40000000",
+      "percentage": "4",
+      "value": "16480",
+      "explorer_url": "https://solscan.io/account/SYNDEMoRskWe1111111111111111111111111111111"
+     },
+     {
+      "rank": 6,
+      "address": "SYNDEMoRskWf1111111111111111111111111111111",
+      "label": null,
+      "amount": "33000000",
+      "percentage": "3.3",
+      "value": "13596",
+      "explorer_url": "https://solscan.io/account/SYNDEMoRskWf1111111111111111111111111111111"
+     },
+     {
+      "rank": 7,
+      "address": "SYNDEMoRskWg1111111111111111111111111111111",
+      "label": null,
+      "amount": "26000000",
+      "percentage": "2.6",
+      "value": "10712",
+      "explorer_url": "https://solscan.io/account/SYNDEMoRskWg1111111111111111111111111111111"
+     },
+     {
+      "rank": 8,
+      "address": "SYNDEMoRskWh1111111111111111111111111111111",
+      "label": null,
+      "amount": "19000000",
+      "percentage": "1.9",
+      "value": "7828",
+      "explorer_url": "https://solscan.io/account/SYNDEMoRskWh1111111111111111111111111111111"
+     },
+     {
+      "rank": 9,
+      "address": "SYNDEMoRskWi1111111111111111111111111111111",
+      "label": null,
+      "amount": "14000000",
+      "percentage": "1.4",
+      "value": "5768",
+      "explorer_url": "https://solscan.io/account/SYNDEMoRskWi1111111111111111111111111111111"
+     },
+     {
+      "rank": 10,
+      "address": "SYNDEMoRskWj1111111111111111111111111111111",
+      "label": null,
+      "amount": "8000000",
+      "percentage": "0.8",
+      "value": "3296",
+      "explorer_url": "https://solscan.io/account/SYNDEMoRskWj1111111111111111111111111111111"
+     }
+    ]
+   }
+  }
+ }
+}
